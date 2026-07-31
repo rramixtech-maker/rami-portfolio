@@ -347,6 +347,47 @@
     width:100%; height:520px; border:0; border-radius:14px; background:var(--surface-2);
   }
 
+  /* ===== TESTIMONIALS ===== */
+  .reviews-grid{
+    display:grid; grid-template-columns: repeat(3,1fr); gap:18px;
+    align-items:start;
+  }
+  @media (max-width:960px){ .reviews-grid{ grid-template-columns: repeat(2,1fr); } }
+  @media (max-width:640px){ .reviews-grid{ grid-template-columns: 1fr; } }
+  .review-card{
+    background: var(--surface); border:1px solid var(--line);
+    border-radius:18px; padding: 22px;
+    display:flex; flex-direction:column; gap:14px;
+  }
+  .review-card .quote{
+    position:relative;
+    background: var(--surface-2); border:1px solid var(--line);
+    border-radius: 14px 14px 14px 4px;
+    padding: 14px 16px;
+    color: var(--text); font-size:14.5px; line-height:1.9;
+  }
+  .review-card .quote + .quote{ border-radius: 14px; }
+  .review-voice{
+    display:flex; align-items:center; gap:10px;
+    background: var(--surface-2); border:1px solid var(--line);
+    border-radius: 14px 14px 14px 4px;
+    padding: 10px 14px;
+  }
+  .review-voice audio{ width:100%; height:36px; }
+  .review-who{
+    display:flex; align-items:center; gap:12px; margin-top:auto;
+  }
+  .review-who .avatar{
+    width:42px; height:42px; border-radius:50%;
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    display:flex; align-items:center; justify-content:center;
+    font-family: var(--font-display); font-weight:900; font-size:17px; color:#05070a;
+    flex-shrink:0;
+  }
+  .review-who b{ font-family: var(--font-display); font-weight:700; font-size:14.5px; color:var(--text); display:block; }
+  .review-who span{ font-size:12px; color:var(--muted-2); }
+  .review-stars{ color:#fbbf24; font-size:13px; letter-spacing:2px; }
+
   /* ===== LANGUAGES ===== */
   .lang-row{ display:flex; gap:40px; flex-wrap:wrap; max-width:640px; margin:0 auto; }
   .lang-item{ flex:1; min-width:220px; }
@@ -379,6 +420,7 @@
     <li><a href="#experience">الخبرات</a></li>
     <li><a href="#projects">المشاريع</a></li>
     <li><a href="#gallery">الأعمال المرئية</a></li>
+    <li><a href="#reviews">التقييمات</a></li>
     <li><a href="#contact">تواصل</a></li>
   </ul>
   <a class="nav-cta" href="#contact">تواصل معي</a>
@@ -707,6 +749,52 @@
       <div style="margin-top:16px;">
         <a class="btn ghost" href="https://drive.google.com/file/d/1L6rMFN0CM6xnN5vRM2cd2liojFEmhjlx/view" target="_blank" rel="noopener">فتح الملف في تبويب جديد ↗</a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <div class="kicker">آراء العملاء</div>
+      <h2>تقييمات العملاء</h2>
+      <p>ردود فعل حقيقية من عملاء استلموا أعمالهم — نصية وصوتية.</p>
+    </div>
+    <div class="reviews-grid">
+
+      <div class="review-card">
+        <div class="quote">يا رهيب يا مجنون! 🔥</div>
+        <div class="quote">النتيجة النهائية خلاص خله — ممتاز</div>
+        <div class="review-voice"><audio controls preload="none" src="assets/voices/review-2.ogg"></audio></div>
+        <div class="review-who">
+          <div class="avatar">إ</div>
+          <div><b>إبراهيم البدراني</b><span>فيديوهات إعلانية بالذكاء الاصطناعي</span></div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+      </div>
+
+      <div class="review-card">
+        <div class="quote">النتيجة مرا ممتازة 👌</div>
+        <div class="quote">هذا زبط مرا.. ومن نفس الزاوية، واو!</div>
+        <div class="review-voice"><audio controls preload="none" src="assets/voices/review-1.ogg"></audio></div>
+        <div class="review-who">
+          <div class="avatar">أ</div>
+          <div><b>أمل الثقفي</b><span>فيديو إعلاني — تصوير منتجات</span></div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+      </div>
+
+      <div class="review-card">
+        <div class="quote">ما شاء الله عليك.. كلها بطلة والله 👏</div>
+        <div class="quote">كل وحدة أفضل من الثانية 🤣</div>
+        <div class="review-who">
+          <div class="avatar">ع</div>
+          <div><b>عميل — مكتب مذكرات نون</b><span>تصميم هوية إعلانية</span></div>
+        </div>
+        <div class="review-stars">★★★★★</div>
+      </div>
+
     </div>
   </div>
 </section>
