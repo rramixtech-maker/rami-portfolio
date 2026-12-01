@@ -172,6 +172,15 @@ section{padding-block:clamp(64px,9vw,110px);position:relative}
 .video-card .cap h4{font:700 14px/1.6 var(--display)}
 .video-card .cap span{font-size:12px;color:var(--muted-2)}
 
+.feature-film{margin-bottom:30px}
+.feature-film .tilt-in{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);border:1px solid var(--line);border-radius:26px;overflow:hidden;background:linear-gradient(165deg,var(--surface-2),var(--surface));box-shadow:0 40px 80px -40px rgba(43,80,255,.6)}
+.film{position:relative;aspect-ratio:16/9;background:#000}
+.film video{width:100%;height:100%;display:block;object-fit:cover;background:#000}
+.film-meta{padding:clamp(20px,3vw,34px);display:flex;flex-direction:column;justify-content:center;gap:10px}
+.film-tag{font:700 12.5px var(--display);color:var(--night);background:var(--volt);padding:5px 14px;border-radius:999px;align-self:flex-start}
+.film-meta h3{font:900 clamp(26px,3.4vw,40px)/1.3 var(--display)}
+.film-meta p{color:var(--muted);font-size:15px;line-height:1.9}
+@media (max-width:860px){ .feature-film .tilt-in{grid-template-columns:minmax(0,1fr)} }
 /* ---------- timeline ---------- */
 .split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px}
 @media (max-width:900px){ .split{grid-template-columns:minmax(0,1fr)} }
@@ -244,7 +253,7 @@ footer{padding-block:28px;color:var(--muted-2);font:500 13px var(--display);disp
     <span>رامي محمود</span></a>
   <ul class="links">
     <li><a href="#work">الأعمال</a></li>
-    <li><a href="#videos">الفيديو</a></li>
+    <li><a href="#videos">فيديوهاتي</a></li>
     <li><a href="#services">الخدمات</a></li>
     <li><a href="#experience">الخبرات</a></li>
     <li><a href="#reviews">التقييمات</a></li>
@@ -324,16 +333,25 @@ footer{padding-block:28px;color:var(--muted-2);font:500 13px var(--display);disp
 
 <!-- VIDEOS -->
 <section id="videos" class="band"><div class="wrap">
-  <div class="head reveal"><div><div class="kicker">من معرض الأعمال</div><h2>الأعمال المرئية</h2></div><p>فيديوهات ومشاريع الوسائط المتعددة مصنّفة حسب أقسامها. المعرض الكامل على <a href="https://drive.google.com/drive/folders/1CNyCGz7XFZTdUWxY7MaPFcRG5MCZmxya?usp=drive_link" target="_blank" rel="noopener" style="color:var(--volt)">Drive ↗</a></p></div>
+  <div class="head reveal"><div><div class="kicker">فيديوهاتي</div><h2>أعمالي المرئية</h2></div><p>مرتّبة من الأقوى: الأفلام والإعلانات بالذكاء الاصطناعي أولاً، ثم محتوى البطولات والأكاديميات. المعرض الكامل على <a href="https://drive.google.com/drive/folders/1CNyCGz7XFZTdUWxY7MaPFcRG5MCZmxya?usp=drive_link" target="_blank" rel="noopener" style="color:var(--volt)">Drive ↗</a></p></div>
+  <div class="feature-film tilt reveal" data-tilt="4"><div class="tilt-in">
+    <div class="film"><video controls preload="none" playsinline poster="assets/videos/rihlat-aldar-poster.jpg" src="assets/videos/rihlat-aldar.mp4"></video></div>
+    <div class="film-meta">
+      <span class="film-tag">الأحدث · فيلم بالذكاء الاصطناعي</span>
+      <h3>رحلة الدار</h3>
+      <p>فيلم قصير مولّد بالكامل بالذكاء الاصطناعي ضمن هوية «عزّنا بطبعنا»، يمرّ على عسير وجازان والطائف ونجد من خلال ورودها وروائحها وأهلها.</p>
+      <div class="tags"><span class="tag">إخراج وكتابة أوامر</span><span class="tag">توليد فيديو</span><span class="tag">مونتاج</span><span class="tag ltr">1:07</span></div>
+    </div>
+  </div></div>
   <div class="tabs" id="tabs">
-    <button class="chip" data-tab="ai" aria-pressed="true">إبداعات بالذكاء الاصطناعي</button>
+    <button class="chip" data-tab="ai" aria-pressed="true">إعلانات بالذكاء الاصطناعي</button>
     <button class="chip" data-tab="open" aria-pressed="false">افتتاح البطولات</button>
-    <button class="chip" data-tab="challenge" aria-pressed="false">تحديات رياضية</button>
+    <button class="chip" data-tab="summary" aria-pressed="false">ملخصات المباريات</button>
     <button class="chip" data-tab="greet" aria-pressed="false">تهاني بالمناسبات</button>
+    <button class="chip" data-tab="tips" aria-pressed="false">نصائح تدريبية</button>
+    <button class="chip" data-tab="challenge" aria-pressed="false">تحديات رياضية</button>
     <button class="chip" data-tab="predict" aria-pressed="false">توقعات المباريات</button>
     <button class="chip" data-tab="social" aria-pressed="false">مقاطع اجتماعية</button>
-    <button class="chip" data-tab="summary" aria-pressed="false">ملخصات المباريات</button>
-    <button class="chip" data-tab="tips" aria-pressed="false">نصائح تدريبية</button>
   </div>
   <div class="pane active" data-pane="ai"><div class="vgrid">
     <div class="video-card" data-id="1TQArzhpQDMRHaM1052089m4Zey7tgtBd" data-title="إعلان لأكاديمية 7"></div>
@@ -343,33 +361,11 @@ footer{padding-block:28px;color:var(--muted-2);font:500 13px var(--display);disp
     <div class="video-card" data-id="1AeCp76OI7jP7Iyw_-DFuB3LhwGMUKtg4" data-title="فيديو إعلان الأرق"></div>
     <div class="video-card" data-id="1yAOkFSWz2tk3qcnl2T5kvhfsnbDEmuY0" data-title="أويا — تجربة النوم مع الغيوم"></div>
     <div class="video-card" data-id="1q5kTodd69N2J2bFS8PVs2EOOR8HiyJa9" data-title="فيديو ذكاء اصطناعي لأكاديمية نادي ساس"></div>
-    <div class="video-card" data-id="1pmark6j4gu2sTZHZaLHgJCgAU-vBYxCH" data-title="شرح لتطوير واجهة موقع رتل"></div>
     <div class="video-card" data-id="1HfQTDAqNBXdknBaiqUPfXxMTQQi9Ahr1" data-title="إعلان تمرين نجوم الاحتراف"></div>
-    <div class="video-card" data-id="1BcXKV4kcHbYLJwB39nVeTlR-UwsW1ZKw" data-title="فيديو تعليمي لقبلة جامع الخير — الجبزية"></div>
   </div></div>
   <div class="pane" data-pane="open"><div class="vgrid">
     <div class="video-card" data-id="15w6mPnYSzLOAH8pI-DCYJ10y1sI8tyX-" data-title="دوري أبطال الفرسان 3"></div>
     <div class="video-card" data-id="10YZ0Zost_RcvZ9zcbTfTt1AAJy9ae140" data-title="برومو الأكاديمية 2"></div>
-  </div></div>
-  <div class="pane" data-pane="challenge"><div class="vgrid">
-    <div class="video-card" data-id="1KJLI1AFLRT76Nx5USzSSxsGoSIZzU1hY" data-title="تحدي معرفة اللاعب"></div>
-    <div class="video-card" data-id="1RSECRJTzVbubMsDIad0Pk9eP-_TxRION" data-title="الفائز في المسابقة"></div>
-  </div></div>
-  <div class="pane" data-pane="greet"><div class="vgrid">
-    <div class="video-card" data-id="1pge6CyhFBFocWm-oSd_6z1dKS4uko7Ig" data-title="احتفال باليوم الوطني"></div>
-    <div class="video-card" data-id="1dwVOHmob2Xx8EChmzRYHS1Sm7_rXCZgF" data-title="تهنئة عيد"></div>
-    <div class="video-card" data-id="1YJsgjwUShj7TnxLH00daaW4rfPNPWcR_" data-title="عيد مبارك"></div>
-    <div class="video-card" data-id="15OUnJQIrX2TbjG4PbLeUWU3nw1wEAEe0" data-title="يوم التأسيس"></div>
-    <div class="video-card" data-id="1e-hVcY9_g7scNBZSX5_7PM0QI3NbWyi1" data-title="عام جديد وأهداف جديدة"></div>
-  </div></div>
-  <div class="pane" data-pane="predict"><div class="vgrid">
-    <div class="video-card" data-id="1175O0POtgyGPzUT0b9Qkc4AIOhXhkdH8" data-title="توقع مباريات (1)"></div>
-    <div class="video-card" data-id="16uOEsgluUoNfS-OB31LZIbBmtnoH_tSz" data-title="توقع مباريات (2)"></div>
-  </div></div>
-  <div class="pane" data-pane="social"><div class="vgrid">
-    <div class="video-card" data-id="1t72mIPhzoSymhC6_WHzwf-PS6go8CE6_" data-title="تجربة لطيفة"></div>
-    <div class="video-card" data-id="1byUV9tmYhUHCaJH6BWYLRlcMsxo1qASh" data-title="تحديات لطيفة"></div>
-    <div class="video-card" data-id="12s0nfTF4JBMhtgi6GR5biUnWxHrbgaIP" data-title="العودة للأكاديمية"></div>
   </div></div>
   <div class="pane" data-pane="summary"><div class="vgrid">
     <div class="video-card" data-id="1k6PSs0nxkS2eBYc2qPHj7bp5mXn3fu6U" data-title="استضافة نادي أبها"></div>
@@ -379,11 +375,31 @@ footer{padding-block:28px;color:var(--muted-2);font:500 13px var(--display);disp
     <div class="video-card" data-id="1T0RPRaaxZxmZGk_3x6Bw-ILskTap0Dtb" data-title="ملخص ضد أكاديمية ليبرو U17"></div>
     <div class="video-card" data-id="164hdiJGcq1QKyUqoHbyIucVtxrsF0U2c" data-title="مباراة ضد أكاديمية جرش"></div>
   </div></div>
+  <div class="pane" data-pane="greet"><div class="vgrid">
+    <div class="video-card" data-id="1pge6CyhFBFocWm-oSd_6z1dKS4uko7Ig" data-title="احتفال باليوم الوطني"></div>
+    <div class="video-card" data-id="1dwVOHmob2Xx8EChmzRYHS1Sm7_rXCZgF" data-title="تهنئة عيد"></div>
+    <div class="video-card" data-id="1YJsgjwUShj7TnxLH00daaW4rfPNPWcR_" data-title="عيد مبارك"></div>
+    <div class="video-card" data-id="15OUnJQIrX2TbjG4PbLeUWU3nw1wEAEe0" data-title="يوم التأسيس"></div>
+    <div class="video-card" data-id="1e-hVcY9_g7scNBZSX5_7PM0QI3NbWyi1" data-title="عام جديد وأهداف جديدة"></div>
+  </div></div>
   <div class="pane" data-pane="tips"><div class="vgrid">
     <div class="video-card" data-id="19U577LEar95t1HApF1CJ4unxFmxmmcm0" data-title="التمركز"></div>
     <div class="video-card" data-id="1lc5H10j-Qmm_FjUC0JNLTfpv0njgOEMW" data-title="لماذا يقسو المدرب على اللاعب أحياناً"></div>
     <div class="video-card" data-id="1R_I8X6WPoJLlFvrfZ89L0MdIQuaytj6p" data-title="تمرير الكرة"></div>
     <div class="video-card" data-id="16oTKFFtD2AHE2DGJzKByUGzbGTz52oiF" data-title="تسديد الكرة"></div>
+  </div></div>
+  <div class="pane" data-pane="challenge"><div class="vgrid">
+    <div class="video-card" data-id="1KJLI1AFLRT76Nx5USzSSxsGoSIZzU1hY" data-title="تحدي معرفة اللاعب"></div>
+    <div class="video-card" data-id="1RSECRJTzVbubMsDIad0Pk9eP-_TxRION" data-title="الفائز في المسابقة"></div>
+  </div></div>
+  <div class="pane" data-pane="predict"><div class="vgrid">
+    <div class="video-card" data-id="1175O0POtgyGPzUT0b9Qkc4AIOhXhkdH8" data-title="توقع مباريات (1)"></div>
+    <div class="video-card" data-id="16uOEsgluUoNfS-OB31LZIbBmtnoH_tSz" data-title="توقع مباريات (2)"></div>
+  </div></div>
+  <div class="pane" data-pane="social"><div class="vgrid">
+    <div class="video-card" data-id="1t72mIPhzoSymhC6_WHzwf-PS6go8CE6_" data-title="تجربة لطيفة"></div>
+    <div class="video-card" data-id="1byUV9tmYhUHCaJH6BWYLRlcMsxo1qASh" data-title="تحديات لطيفة"></div>
+    <div class="video-card" data-id="12s0nfTF4JBMhtgi6GR5biUnWxHrbgaIP" data-title="العودة للأكاديمية"></div>
   </div></div>
 </div></section>
 
