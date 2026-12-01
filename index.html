@@ -3,883 +3,607 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>رامي محمود عبدالعزيز — مهندس تقنية معلومات ومصمم وسائط متعددة</title>
-<meta name="description" content="الموقع الشخصي لرامي محمود عبدالعزيز، مهندس تكنولوجيا معلومات ومصمم وسائط متعددة ومستشار تقني.">
+<title>رامي محمود — مصمم هويات بصرية وإعلام رياضي</title>
+<meta name="description" content="الموقع الشخصي لرامي محمود عبدالعزيز: مصمم جرافيك وهويات بصرية، أخصائي إعلام رياضي وتشغيل أكاديميات، ومهندس تقنية معلومات.">
+<meta property="og:title" content="رامي محمود — ملف الأعمال">
+<meta property="og:description" content="هويات بصرية، إعلام رياضي، حملات تجارية، متاجر ومواقع.">
+<meta property="og:image" content="assets/work/pf14.jpg">
+<meta name="theme-color" content="#070C17">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23D4F23A'/%3E%3Cpath d='M61 14 L79 20 L73 48 C69 69 54 81 29 83 L27 67 C45 65 53 58 56 45 Z' fill='%230B1424'/%3E%3Ccircle cx='19' cy='50' r='9' fill='%230B1424'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --bg: #05070a;
-    --panel: #0d1015;
-    --surface: #161b23;
-    --surface-2: #1d2430;
-    --text: #f1f4f8;
-    --muted: #93a0b1;
-    --muted-2: #6b7684;
-    --accent: #18a7c4;
-    --accent-soft: rgba(24,167,196,0.12);
-    --accent-2: #f0294f;
-    --accent-2-soft: rgba(240,41,79,0.12);
-    --line: rgba(255,255,255,0.08);
-    --font-display: 'Tajawal', sans-serif;
-    --font-body: 'IBM Plex Sans Arabic', sans-serif;
-  }
+:root{
+  --bg:#070C17; --night:#0B1424; --surface:#101A30; --surface-2:#17233F; --fg:#F5F3EC; --muted:#9BA6BC; --muted-2:#6F7B93;
+  --line:rgba(245,243,236,.10); --blue:#2B50FF; --blue-soft:rgba(43,80,255,.16); --volt:#D4F23A; --volt-soft:rgba(212,242,58,.12);
+  --display:"Alexandria","Segoe UI",Tahoma,sans-serif; --text:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.9 var(--text);overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+h1,h2,h3,h4{font-family:var(--display);text-wrap:balance}
+:focus-visible{outline:3px solid var(--volt);outline-offset:3px;border-radius:8px}
+.ltr{direction:ltr;unicode-bidi:isolate}
+.wrap{max-width:1220px;margin-inline:auto;padding-inline:clamp(16px,5vw,44px)}
+section{padding-block:clamp(64px,9vw,110px);position:relative}
+.kicker{font:700 13px var(--display);color:var(--volt);display:inline-flex;align-items:center;gap:10px}
+.kicker::before{content:"";width:34px;height:4px;border-radius:4px;background:var(--blue)}
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px 28px;margin-bottom:34px}
+.head h2{font-weight:900;font-size:clamp(28px,4.4vw,46px);line-height:1.3;margin-top:6px}
+.head p{color:var(--muted);max-width:38em;font-size:15px}
 
-  *{ box-sizing:border-box; margin:0; padding:0; }
-  html{ scroll-behavior:smooth; }
-  body{
-    background: var(--bg);
-    font-family: var(--font-body);
-    color: var(--text);
-    line-height:1.6;
-  }
-  img{ max-width:100%; display:block; }
-  a{ color:inherit; }
-  section{ padding: 90px 6vw; }
-  .container{ max-width: 1180px; margin:0 auto; }
-  .eyebrow{
-    display:inline-flex;
-    align-items:center;
-    gap:8px;
-    font-size: 12.5px;
-    letter-spacing: 0.5px;
-    color: var(--accent);
-    background: var(--accent-soft);
-    border: 1px solid rgba(56,189,248,0.3);
-    padding: 6px 14px;
-    border-radius: 999px;
-    margin-bottom: 18px;
-    font-weight:600;
-  }
-  .eyebrow::before{
-    content:"";
-    width:7px; height:7px;
-    border-radius:50%;
-    background: var(--accent);
-    box-shadow: 0 0 0 3px var(--accent-soft);
-  }
-  .section-head{ text-align:center; max-width:640px; margin:0 auto 50px; }
-  .section-head .kicker{
-    font-family: var(--font-display);
-    font-weight:700;
-    font-size:13px;
-    letter-spacing:1px;
-    color: var(--accent);
-    margin-bottom:10px;
-  }
-  .section-head h2{
-    font-family: var(--font-display);
-    font-weight:900;
-    font-size: clamp(26px,4vw,36px);
-    color: var(--text);
-  }
-  .section-head p{ color:var(--muted); margin-top:12px; font-size:15px; }
+/* ---------- nav ---------- */
+.nav{position:sticky;top:0;z-index:40;background:rgba(7,12,23,.72);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:800 18px var(--display)}
+.brand svg{width:36px;height:36px;flex:none}
+.links{display:flex;gap:2px;list-style:none}
+.links a{text-decoration:none;font:600 14px var(--display);color:var(--muted);padding:8px 12px;border-radius:999px;transition:color .2s,background .2s}
+.links a:hover{color:var(--fg);background:var(--surface)}
+.cta{background:var(--volt);color:var(--night);font:800 14px var(--display);padding:10px 20px;border-radius:999px;text-decoration:none;white-space:nowrap;box-shadow:0 8px 24px -8px var(--volt)}
+@media (max-width:980px){ .links{display:none} }
 
-  /* ===== NAV ===== */
-  header.nav{
-    position:sticky; top:0; z-index:50;
-    display:flex; align-items:center; justify-content:space-between;
-    padding: 18px 6vw;
-    background: rgba(5,7,10,0.85);
-    backdrop-filter: blur(10px);
-    border-bottom: 1px solid var(--line);
-  }
-  .logo{
-    font-family: var(--font-display);
-    font-weight:900;
-    font-size:19px;
-    display:flex; align-items:center; gap:8px;
-  }
-  .logo span{ color: var(--accent); }
-  nav.links{ display:flex; gap:30px; list-style:none; }
-  nav.links a{
-    text-decoration:none;
-    font-size:14.5px;
-    font-weight:500;
-    color: var(--muted);
-    transition: color .2s;
-  }
-  nav.links a:hover{ color: var(--text); }
-  .nav-cta{
-    background: linear-gradient(135deg, var(--accent), var(--accent-2));
-    color:#05070a;
-    font-weight:700;
-    font-size:14px;
-    padding: 10px 22px;
-    border-radius: 999px;
-    text-decoration:none;
-    white-space:nowrap;
-  }
-  .nav-toggle{ display:none; }
-  @media (max-width: 860px){
-    nav.links{ display:none; }
-    .nav-toggle{ display:block; }
-  }
+/* ---------- hero ---------- */
+.hero{padding-block:clamp(40px,6vw,76px) clamp(70px,9vw,120px);overflow:hidden;isolation:isolate}
+#scene{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.hero::before{content:"";position:absolute;inset:0;z-index:-2;background:
+  radial-gradient(60% 55% at 22% 38%,rgba(43,80,255,.32),transparent 70%),
+  radial-gradient(40% 40% at 86% 12%,rgba(212,242,58,.10),transparent 70%)}
+.floor{position:absolute;left:-30%;right:-30%;bottom:-2px;height:46%;z-index:-2;transform:perspective(700px) rotateX(64deg);transform-origin:50% 100%;
+  background:repeating-linear-gradient(90deg,rgba(43,80,255,.34) 0 1px,transparent 1px 72px),repeating-linear-gradient(0deg,rgba(43,80,255,.34) 0 1px,transparent 1px 72px);
+  -webkit-mask-image:linear-gradient(to top,#000 10%,transparent 92%);mask-image:linear-gradient(to top,#000 10%,transparent 92%);animation:floor 9s linear infinite}
+@keyframes floor{to{background-position:0 72px,0 72px}}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1{font-weight:900;font-size:clamp(44px,8.6vw,112px);line-height:1.1;margin-top:12px;letter-spacing:-.01em}
+.hero h1 em{font-style:normal;color:var(--volt);text-shadow:0 0 44px rgba(212,242,58,.35)}
+.roles{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.role{font:700 13.5px var(--display);border:1px solid var(--line);background:rgba(16,26,48,.7);backdrop-filter:blur(6px);padding:7px 14px;border-radius:999px}
+.role:first-child{background:var(--volt);color:var(--night);border-color:var(--volt)}
+.lede{text-shadow:0 2px 14px rgba(7,12,23,.95),0 0 4px rgba(7,12,23,.9);color:#D5DAE4;font-size:clamp(15.5px,1.6vw,18px);max-width:34em;margin-top:18px}
+.btn-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 24px;border-radius:14px;font:800 14.5px var(--display);text-decoration:none;border:1px solid var(--line);background:rgba(23,35,63,.8);backdrop-filter:blur(6px);transition:transform .2s,border-color .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);border-color:var(--volt)}
+.btn.primary{background:var(--volt);color:var(--night);border-color:var(--volt);box-shadow:0 14px 34px -12px var(--volt)}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.pill{font:500 13px var(--display);color:var(--muted);border:1px solid var(--line);border-radius:12px;padding:7px 13px;background:rgba(11,20,36,.6)}
+.pill a{text-decoration:none;color:var(--fg)}
 
-  /* ===== HERO ===== */
-  .hero{
-    position:relative;
-    padding: 70px 6vw 90px;
-    overflow:hidden;
-    background:
-      radial-gradient(circle at 85% 10%, var(--accent-soft), transparent 45%),
-      radial-gradient(circle at 10% 90%, var(--accent-2-soft), transparent 40%);
-  }
-  .hero-grid{
-    max-width:1180px; margin:0 auto;
-    display:grid;
-    grid-template-columns: 1.15fr 0.85fr;
-    align-items:center;
-    gap: 50px;
-  }
-  @media (max-width:860px){ .hero-grid{ grid-template-columns:1fr; } .hero-media{ order:-1; } }
-  .hero h1{
-    font-family: var(--font-display);
-    font-weight:900;
-    font-size: clamp(34px,5vw,54px);
-    line-height:1.15;
-    margin-bottom:14px;
-  }
-  .hero h1 .accent{ color: var(--accent); }
-  .roles{
-    display:flex; flex-wrap:wrap; gap:10px 14px; align-items:center;
-    font-family: var(--font-display); font-weight:700; font-size:16.5px;
-    color: var(--muted); margin-bottom:22px;
-  }
-  .roles .dot{ color:var(--accent); font-size:10px; }
-  .hero p.lede{ color:var(--muted); font-size:15.5px; max-width:520px; margin-bottom:30px; }
-  .btn-row{ display:flex; flex-wrap:wrap; gap:14px; margin-bottom:34px; }
-  .btn{
-    display:inline-flex; align-items:center; gap:8px;
-    padding: 13px 26px; border-radius: 12px;
-    font-weight:700; font-size:14.5px; text-decoration:none;
-    font-family: var(--font-display);
-  }
-  .btn.primary{ background: linear-gradient(135deg, var(--accent), var(--accent-2)); color:#05070a; }
-  .btn.ghost{ background: var(--surface-2); border:1px solid var(--line); color:var(--text); }
+.tilt{perspective:1100px}
+.tilt-in{transform-style:preserve-3d;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .18s ease-out;will-change:transform}
+.photo-wrap{justify-self:center;width:min(100%,360px)}
+.photo{position:relative;aspect-ratio:4/5;border-radius:30px;padding:4px;background:linear-gradient(150deg,var(--blue),var(--volt));box-shadow:0 50px 90px -30px rgba(43,80,255,.7),0 0 0 1px rgba(255,255,255,.05)}
+.photo .img{position:absolute;inset:4px;border-radius:26px;overflow:hidden;background:var(--surface)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:top center}
+.photo .img::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,12,23,.75),transparent 38%)}
+.badge{position:absolute;background:rgba(16,26,48,.86);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;padding:10px 16px;font-family:var(--display);box-shadow:0 20px 40px -14px rgba(0,0,0,.7)}
+.badge b{display:block;font-weight:900;font-size:22px;color:var(--volt);line-height:1.2;direction:ltr;text-align:right}
+.badge span{font-size:11.5px;color:var(--muted)}
+.badge.b1{left:-22px;bottom:34px;transform:translateZ(70px)}
+.badge.b2{right:-18px;top:30px;transform:translateZ(90px);display:flex;align-items:center;gap:10px;font:700 12.5px var(--display)}
+.badge.b2 svg{width:30px;height:30px}
+@media (max-width:860px){ .hero-grid{grid-template-columns:minmax(0,1fr)} .photo-wrap{width:min(78%,300px);order:-1} .badge.b1{left:-8px} .badge.b2{right:-8px} }
 
-  .contact-row{ display:flex; flex-wrap:wrap; gap:10px; }
-  .contact-pill{
-    display:flex; align-items:center; gap:8px;
-    background: var(--surface-2); border:1px solid var(--line);
-    padding: 9px 16px; border-radius:12px; font-size:13.5px; color:var(--text);
-    direction: ltr;
-  }
-  .contact-pill b{ color:var(--muted); font-weight:500; direction: rtl; }
-  .contact-pill a{ text-decoration:none; color:var(--text); }
-  .contact-pill.link{ color:var(--accent); border-color: rgba(56,189,248,0.35); }
-  .contact-pill.link a{ color:var(--accent); }
+/* ---------- stats ---------- */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:clamp(36px,5vw,60px)}
+.stat{background:linear-gradient(160deg,rgba(23,35,63,.9),rgba(16,26,48,.75));border:1px solid var(--line);border-radius:20px;padding:20px 18px;backdrop-filter:blur(8px)}
+.stat b{display:block;font:900 clamp(26px,3.6vw,40px)/1.1 var(--display);direction:ltr;text-align:right;font-variant-numeric:tabular-nums;transform:translateZ(30px)}
+.stat span{display:block;font:500 12.5px/1.6 var(--display);color:var(--muted);margin-top:6px}
+.stat:first-child b{color:var(--volt)}
+@media (max-width:760px){ .stats{grid-template-columns:repeat(2,minmax(0,1fr))} }
 
-  .hero-media{ position:relative; display:flex; justify-content:center; }
-  .photo-frame{
-    position:relative; width:100%; max-width:340px; aspect-ratio: 4/5;
-    border-radius: 32px; padding:5px;
-    background: linear-gradient(150deg, var(--accent), var(--accent-2));
-  }
-  .photo-inner{
-    position:relative; width:100%; height:100%;
-    border-radius: 28px; overflow:hidden; background:var(--surface);
-  }
-  .photo-inner img{
-    width:100%; height:100%; object-fit:cover; object-position: top center;
-  }
-  .photo-inner::after{
-    content:""; position:absolute; inset:0;
-    background: linear-gradient(0deg, var(--bg) 0%, transparent 30%);
-  }
-  .float-badge{
-    position:absolute; bottom:-18px; left:-18px;
-    background: var(--surface); border:1px solid var(--line);
-    border-radius:16px; padding:14px 18px;
-    box-shadow: 0 20px 40px -10px rgba(0,0,0,0.6);
-    font-family: var(--font-display);
-  }
-  .float-badge .n{ font-weight:900; font-size:22px; color:var(--accent); }
-  .float-badge .l{ font-size:11.5px; color:var(--muted); }
-  @media (max-width:640px){ .float-badge{ left:6px; bottom:-14px; padding:10px 14px; } }
+/* ---------- 3D ring ---------- */
+.ring-sec{padding-block:20px clamp(56px,8vw,90px);overflow:hidden}
+.ring-stage{height:clamp(330px,46vw,470px);perspective:1300px;display:grid;place-items:center;touch-action:pan-y;cursor:grab}
+.ring-stage:active{cursor:grabbing}
+.ring{position:relative;width:var(--w);height:calc(var(--w) * 1.777);transform-style:preserve-3d;transform:translateZ(calc(var(--r) * -1)) rotateY(var(--a,0deg))}
+.ring button{position:absolute;inset:0;border:0;padding:0;border-radius:16px;overflow:hidden;background:var(--surface);backface-visibility:hidden;
+  transform:rotateY(calc(var(--i) * var(--step))) translateZ(var(--r));box-shadow:0 30px 60px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.07)}
+.ring img{width:100%;height:100%;object-fit:cover;pointer-events:none;user-select:none}
+.ring-hint{text-align:center;color:var(--muted-2);font:500 13px var(--display);margin-top:10px}
 
-  /* ===== STATS ===== */
-  .stats{
-    max-width:1180px; margin: -46px auto 0; position:relative; z-index:2;
-    display:grid; grid-template-columns: repeat(4,1fr); gap:16px;
-    padding: 0 6vw;
-  }
-  @media (max-width:760px){ .stats{ grid-template-columns: repeat(2,1fr); } }
-  .stat-card{
-    background: var(--surface); border:1px solid var(--line); border-radius:18px;
-    padding: 22px 18px; text-align:center;
-  }
-  .stat-card .num{ font-family: var(--font-display); font-weight:900; font-size:28px; color:var(--text); }
-  .stat-card .lbl{ font-size:12.5px; color:var(--muted); margin-top:4px; }
+/* ---------- filters + cards ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.chip{border:1px solid var(--line);background:rgba(16,26,48,.7);border-radius:999px;padding:8px 16px;font:700 13.5px var(--display);display:inline-flex;gap:8px;align-items:center;transition:all .15s}
+.chip small{font:700 11px var(--display);color:var(--muted-2)}
+.chip:hover{border-color:var(--volt)}
+.chip[aria-pressed="true"]{background:var(--volt);color:var(--night);border-color:var(--volt)}
+.chip[aria-pressed="true"] small{color:var(--night)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:20px}
+.card{grid-column:span 4;min-width:0;border:0;background:none;padding:0;text-align:right}
+.card.feature{grid-column:span 6}
+.card .tilt-in{display:flex;flex-direction:column;height:100%;border:1px solid var(--line);background:linear-gradient(165deg,var(--surface-2),var(--surface));border-radius:22px;overflow:hidden;position:relative;
+  box-shadow:0 30px 60px -34px rgba(0,0,0,.9)}
+.card .cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:var(--surface-2)}
+.card.feature .cover{aspect-ratio:16/10}
+.card .cover img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.card .count{position:absolute;left:12px;bottom:12px;background:rgba(7,12,23,.82);border-radius:999px;padding:4px 12px;font:600 12px var(--display)}
+.card .meta{padding:16px 20px 20px;display:flex;flex-direction:column;gap:4px;transform:translateZ(34px)}
+.card .cat{font:700 12px var(--display);color:var(--volt)}
+.card h3{font:800 19px/1.5 var(--display)}
+.card .open{font:600 13px var(--display);color:var(--muted);margin-top:4px}
+.glare{position:absolute;inset:0;pointer-events:none;border-radius:inherit;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.14),transparent 55%);opacity:0;transition:opacity .25s}
+.card:hover .glare,.tilt:hover > .tilt-in > .glare{opacity:1}
+.card:hover .tilt-in{border-color:rgba(212,242,58,.55);box-shadow:0 40px 70px -30px rgba(43,80,255,.55)}
+.card:hover .cover img{transform:scale(1.05)}
+.card:hover .open{color:var(--fg)}
+@media (max-width:980px){ .card,.card.feature{grid-column:span 6} }
+@media (max-width:640px){ .card,.card.feature{grid-column:span 12} }
 
-  /* ===== ABOUT ===== */
-  .about-grid{
-    display:grid; grid-template-columns: 1fr 1fr; gap:40px;
-  }
-  @media (max-width:760px){ .about-grid{ grid-template-columns:1fr; } }
-  .about-grid .block h3{
-    font-family: var(--font-display); font-size:16px; color:var(--accent);
-    font-weight:700; margin-bottom:10px;
-  }
-  .about-grid .block p{ color:var(--muted); font-size:14.5px; line-height:1.95; }
+/* ---------- generic card grids ---------- */
+.band{background:linear-gradient(180deg,rgba(16,26,48,.55),rgba(11,20,36,.2));border-block:1px solid var(--line)}
+.cols3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cols4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+@media (max-width:980px){ .cols3,.cols4{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:600px){ .cols3,.cols4{grid-template-columns:minmax(0,1fr)} }
+.panel{border:1px solid var(--line);background:linear-gradient(165deg,var(--surface-2),var(--surface));border-radius:20px;padding:22px;position:relative;height:100%}
+.panel h3{font:800 16.5px/1.6 var(--display);margin-bottom:8px}
+.panel p,.panel li{color:var(--muted);font-size:14.5px;line-height:1.85}
+.panel ul{list-style:none;display:grid;gap:5px}
+.panel li{padding-right:14px;position:relative}
+.panel li::before{content:"";position:absolute;right:0;top:.75em;width:5px;height:5px;border-radius:50%;background:var(--volt)}
+.panel a.more{display:inline-block;margin-top:10px;font:700 13px var(--display);color:var(--volt);text-decoration:none;border-bottom:1px dashed rgba(212,242,58,.45)}
+.svc .ico{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--blue-soft);border:1px solid rgba(43,80,255,.4);margin-bottom:14px;transform:translateZ(40px)}
+.svc .ico svg{width:24px;height:24px;stroke:var(--volt);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.live .panel{border-top:3px solid var(--blue)}
+.live .full{grid-column:1/-1}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag{border:1px solid var(--line);background:rgba(23,35,63,.7);border-radius:999px;padding:6px 14px;font:600 12.8px var(--display)}
 
-  /* ===== SKILLS ===== */
-  .skills-wrap{ display:grid; grid-template-columns: 1fr 1fr; gap:60px; }
-  @media (max-width:760px){ .skills-wrap{ grid-template-columns:1fr; gap:36px; } }
-  .skill-row{ margin-bottom: 20px; }
-  .skill-row:last-child{ margin-bottom:0; }
-  .skill-top{ display:flex; justify-content:space-between; margin-bottom:8px; font-size:14px; }
-  .skill-top b{ font-family: var(--font-display); font-weight:700; }
-  .skill-top span{ color:var(--muted); font-size:12.5px; }
-  .bar{ height:9px; background: var(--surface-2); border-radius:999px; overflow:hidden; }
-  .bar i{ display:block; height:100%; border-radius:999px;
-    background: linear-gradient(to left, var(--accent), var(--accent-2)); }
+/* ---------- videos ---------- */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.pane{display:none}.pane.active{display:block}
+.vgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+@media (max-width:980px){ .vgrid{grid-template-columns:repeat(2,minmax(0,1fr))} }
+@media (max-width:600px){ .vgrid{grid-template-columns:minmax(0,1fr)} }
+.video-card{border:1px solid var(--line);background:var(--surface);border-radius:18px;overflow:hidden;transition:transform .25s,border-color .25s}
+.video-card:hover{transform:translateY(-5px);border-color:rgba(212,242,58,.5)}
+.video-card .frame{position:relative;aspect-ratio:16/10;background:linear-gradient(140deg,var(--surface-2),#0d1630);display:grid;place-items:center;cursor:pointer;overflow:hidden}
+.video-card .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.75;transition:opacity .2s,transform .5s}
+.video-card:hover .frame img{opacity:.95;transform:scale(1.04)}
+.video-card .frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.play{position:relative;width:58px;height:58px;border-radius:50%;background:var(--volt);display:grid;place-items:center;box-shadow:0 0 0 10px rgba(212,242,58,.16),0 16px 30px -8px rgba(0,0,0,.7)}
+.play::after{content:"";width:0;height:0;margin-inline-start:4px;border-style:solid;border-width:10px 0 10px 16px;border-color:transparent transparent transparent var(--night)}
+.video-card .cap{padding:13px 16px}
+.video-card .cap h4{font:700 14px/1.6 var(--display)}
+.video-card .cap span{font-size:12px;color:var(--muted-2)}
 
-  .soft-title{ font-family: var(--font-display); font-weight:800; font-size:16px; margin: 6px 0 16px; }
-  .tags{ display:flex; flex-wrap:wrap; gap:9px; }
-  .tag{
-    font-size: 12.8px; color: var(--text); background: var(--surface-2);
-    border: 1px solid var(--line); padding: 8px 15px; border-radius: 999px;
-  }
+/* ---------- timeline ---------- */
+.split{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px}
+@media (max-width:900px){ .split{grid-template-columns:minmax(0,1fr)} }
+.tl{display:grid;gap:26px;border-right:2px solid var(--line);padding-right:24px}
+.job{position:relative}
+.job::before{content:"";position:absolute;right:-33px;top:9px;width:16px;height:16px;border-radius:50%;background:var(--volt);border:4px solid var(--bg);box-shadow:0 0 0 2px var(--volt),0 0 22px var(--volt)}
+.job h3{font:800 17px/1.6 var(--display)}
+.job .when{font:600 13px var(--display);color:var(--volt)}
+.job ul{list-style:none;margin-top:6px;display:grid;gap:4px}
+.job li{color:var(--muted);font-size:14.5px;line-height:1.85;padding-right:14px;position:relative}
+.job li::before{content:"";position:absolute;right:0;top:.8em;width:5px;height:5px;background:var(--blue);transform:rotate(45deg)}
+.side{display:grid;gap:14px;align-content:start}
 
-  /* ===== EXPERIENCE TIMELINE ===== */
-  .timeline{ position:relative; max-width:820px; margin:0 auto; }
-  .timeline::before{
-    content:""; position:absolute; top:6px; bottom:6px; right:15px; width:2px;
-    background: linear-gradient(to bottom, var(--accent), rgba(56,189,248,0.05));
-  }
-  .tl-item{ position:relative; padding-inline-start:46px; padding-bottom:32px; }
-  .tl-item:last-child{ padding-bottom:0; }
-  .tl-node{
-    position:absolute; right:7px; top:4px; width:18px; height:18px; border-radius:50%;
-    background: var(--bg); border:2px solid var(--accent); box-shadow: 0 0 0 5px var(--bg);
-  }
-  .tl-node::after{ content:""; position:absolute; inset:4px; border-radius:50%; background:var(--accent); }
-  .tl-head{ display:flex; flex-wrap:wrap; justify-content:space-between; align-items:baseline; gap:8px 16px; margin-bottom:8px; }
-  .tl-role{ font-family: var(--font-display); font-weight:800; font-size:17px; }
-  .tl-org{ color:var(--accent); font-weight:600; font-size:13.5px; }
-  .tl-date{ font-size:12.5px; color:var(--muted-2); background:var(--surface-2); padding:4px 12px; border-radius:999px; white-space:nowrap; }
-  .tl-list{ list-style:none; display:flex; flex-direction:column; gap:7px; }
-  .tl-list li{ position:relative; padding-inline-start:16px; color:var(--muted); font-size:14px; line-height:1.85; }
-  .tl-list li::before{ content:""; position:absolute; right:0; top:9px; width:5px; height:5px; border-radius:1px; background:var(--accent-2); transform: rotate(45deg); }
+/* ---------- reviews ---------- */
+.review{display:flex;flex-direction:column;gap:12px}
+.quote{background:rgba(7,12,23,.55);border:1px solid var(--line);border-radius:14px 14px 14px 4px;padding:12px 16px;font-size:14.5px;color:var(--fg)}
+.review audio{width:100%;height:38px}
+.who{display:flex;align-items:center;gap:12px;margin-top:auto}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--volt));display:grid;place-items:center;font:900 17px var(--display);color:var(--night);flex:none}
+.who b{font:700 14.5px var(--display);display:block}
+.who span{font-size:12px;color:var(--muted-2)}
+.stars{color:var(--volt);font-size:13px;letter-spacing:2px}
 
-  /* ===== EDUCATION ===== */
-  .edu-grid{ display:grid; grid-template-columns: 1fr 1fr; gap:14px; }
-  @media (max-width:760px){ .edu-grid{ grid-template-columns:1fr; } }
-  .edu-item{
-    display:flex; gap:14px; align-items:flex-start;
-    background: var(--surface); border:1px solid var(--line);
-    padding: 16px 20px; border-radius:14px;
-  }
-  .edu-item .mark{ color:var(--accent); font-family:var(--font-display); font-weight:900; font-size:15px; margin-top:1px; }
-  .edu-item p{ font-size:14.2px; color:var(--text); line-height:1.85; }
-  .edu-item p span{ color:var(--muted); display:block; font-size:12.8px; margin-top:2px; }
+/* ---------- contact ---------- */
+.contact-box{position:relative;overflow:hidden;border-radius:32px;background:var(--volt);color:var(--night);padding:clamp(34px,6vw,70px)}
+.contact-box .mark{position:absolute;left:-40px;bottom:-90px;width:min(60%,420px);opacity:.1;pointer-events:none}
+.contact-box .kicker{color:var(--night)}
+.contact-box h2{font-weight:900;font-size:clamp(30px,5.4vw,60px);line-height:1.25;margin-top:8px;position:relative}
+.contact-box p{max-width:34em;margin-top:12px;font-weight:500;position:relative}
+.rows{display:grid;gap:10px;margin-top:26px;max-width:640px;position:relative}
+.row{display:flex;align-items:center;gap:14px;background:var(--night);color:var(--fg);border-radius:16px;padding:12px 18px;min-width:0;text-decoration:none;transition:transform .2s}
+a.row:hover{transform:translateX(-6px)}
+.row b{font:700 12px var(--display);color:var(--volt);flex:none;width:86px}
+.row span{font:700 15.5px var(--display);min-width:0;overflow-wrap:anywhere;flex:1}
+.row i{font-style:normal;color:var(--volt)}
+footer{padding-block:28px;color:var(--muted-2);font:500 13px var(--display);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
-  /* ===== PROJECTS ===== */
-  .proj-grid{ display:grid; grid-template-columns: repeat(3,1fr); gap:18px; }
-  @media (max-width:960px){ .proj-grid{ grid-template-columns: repeat(2,1fr); } }
-  @media (max-width:640px){ .proj-grid{ grid-template-columns: 1fr; } }
-  .proj-card{
-    background: linear-gradient(160deg, var(--surface-2), var(--surface));
-    border: 1px solid var(--line); border-radius:18px; padding: 22px 22px; position:relative;
-    transition: transform .2s, border-color .2s;
-  }
-  .proj-card:hover{ transform: translateY(-4px); border-color: rgba(56,189,248,0.4); }
-  .proj-card h3{ font-family: var(--font-display); font-size:15.5px; color:var(--accent-2); font-weight:700; margin-bottom:10px; }
-  .proj-card p{ font-size:13.6px; color:var(--muted); line-height:1.9; }
-  .proj-card a{ display:inline-block; margin-top:12px; font-size:12.5px; color:var(--accent); text-decoration:none; border-bottom:1px dashed rgba(56,189,248,0.4); }
-  .proj-card.full{ grid-column: 1 / -1; }
+/* ---------- modal ---------- */
+.modal{position:fixed;inset:0;z-index:80;background:rgba(4,8,16,.93);backdrop-filter:blur(8px);display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.modal[hidden]{display:none}
+.m-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+.m-top h3{font:800 clamp(16px,2.4vw,22px)/1.5 var(--display)}
+.m-top .cnt{font:600 13px var(--display);color:var(--muted)}
+.icon{flex:none;width:46px;height:46px;border-radius:50%;border:1px solid rgba(245,243,236,.28);background:rgba(11,20,36,.6);display:grid;place-items:center;font:700 20px var(--display);transition:all .15s}
+.icon:hover{background:var(--volt);color:var(--night);border-color:var(--volt)}
+.stage{position:relative;min-height:0}
+.stage .frame{position:absolute;inset:0 70px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.stage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.7)}
+.stage .prev,.stage .next{position:absolute;top:50%;transform:translateY(-50%)}
+.stage .prev{right:12px}.stage .next{left:12px}
+@media (max-width:640px){ .stage .frame{inset:0 10px 58px} .stage .prev,.stage .next{top:auto;bottom:4px;transform:none} .stage .prev{right:calc(50% + 6px)} .stage .next{left:calc(50% + 6px)} }
+.m-bot{padding-block:12px 18px;display:grid;gap:10px}
+.m-bot p{font-size:14.5px;line-height:1.8;color:#D8DCE6;max-width:80ch}
+.thumbs{display:flex;gap:8px;overflow-x:auto;padding-block:4px;scrollbar-width:thin}
+.thumbs button{flex:none;width:78px;height:58px;border-radius:9px;overflow:hidden;border:2px solid transparent;padding:0;background:var(--surface);opacity:.55}
+.thumbs button[aria-current="true"]{border-color:var(--volt);opacity:1}
+.thumbs img{width:100%;height:100%;object-fit:cover}
 
-  /* ===== MEDIA GALLERY ===== */
-  .gallery-tabs{
-    display:flex; flex-wrap:wrap; gap:10px; justify-content:center;
-    margin-bottom: 34px;
-  }
-  .gallery-tab{
-    font-family: var(--font-display); font-weight:700; font-size:13.5px;
-    color: var(--muted); background: var(--surface-2); border:1px solid var(--line);
-    padding: 9px 18px; border-radius:999px; cursor:pointer; transition: all .15s;
-  }
-  .gallery-tab:hover{ color:var(--text); border-color: rgba(56,189,248,0.35); }
-  .gallery-tab.active{
-    color:#05070a; background: linear-gradient(135deg, var(--accent), var(--accent-2));
-    border-color: transparent;
-  }
-  .gallery-grid{
-    display:grid; grid-template-columns: repeat(3,1fr); gap:18px;
-  }
-  @media (max-width:960px){ .gallery-grid{ grid-template-columns: repeat(2,1fr); } }
-  @media (max-width:640px){ .gallery-grid{ grid-template-columns: 1fr; } }
-  .gallery-pane{ display:none; }
-  .gallery-pane.active{ display:block; }
-  .video-card{
-    background: var(--surface); border:1px solid var(--line); border-radius:16px;
-    overflow:hidden; position:relative;
-  }
-  .video-card .frame{
-    position:relative; width:100%; aspect-ratio: 16/10; background: var(--surface-2);
-    display:flex; align-items:center; justify-content:center; cursor:pointer;
-  }
-  .video-card .frame iframe{ position:absolute; inset:0; width:100%; height:100%; border:0; }
-  .play-btn{
-    width:56px; height:56px; border-radius:50%;
-    background: linear-gradient(135deg, var(--accent), var(--accent-2));
-    display:flex; align-items:center; justify-content:center;
-    box-shadow: 0 10px 30px -6px rgba(0,0,0,0.6);
-  }
-  .play-btn::after{
-    content:""; width:0; height:0; margin-inline-start:4px;
-    border-style:solid; border-width:10px 0 10px 16px;
-    border-color: transparent transparent transparent #05070a;
-  }
-  .video-card .cap{ padding: 14px 16px; }
-  .video-card .cap h4{ font-family: var(--font-display); font-size:13.5px; font-weight:700; color:var(--text); line-height:1.6; }
-  .video-card .cap span{ font-size:11.5px; color:var(--muted-2); }
-
-  .design-block{
-    margin-top:44px; background: var(--surface); border:1px solid var(--line);
-    border-radius:20px; padding: 28px; text-align:center;
-  }
-  .design-block h3{ font-family: var(--font-display); font-weight:800; font-size:17px; margin-bottom:10px; }
-  .design-block p{ color:var(--muted); font-size:14px; max-width:520px; margin:0 auto 20px; }
-  .pdf-frame{
-    width:100%; height:520px; border:0; border-radius:14px; background:var(--surface-2);
-  }
-
-  /* ===== TESTIMONIALS ===== */
-  .reviews-grid{
-    display:grid; grid-template-columns: repeat(3,1fr); gap:18px;
-    align-items:start;
-  }
-  @media (max-width:960px){ .reviews-grid{ grid-template-columns: repeat(2,1fr); } }
-  @media (max-width:640px){ .reviews-grid{ grid-template-columns: 1fr; } }
-  .review-card{
-    background: var(--surface); border:1px solid var(--line);
-    border-radius:18px; padding: 22px;
-    display:flex; flex-direction:column; gap:14px;
-  }
-  .review-card .quote{
-    position:relative;
-    background: var(--surface-2); border:1px solid var(--line);
-    border-radius: 14px 14px 14px 4px;
-    padding: 14px 16px;
-    color: var(--text); font-size:14.5px; line-height:1.9;
-  }
-  .review-card .quote + .quote{ border-radius: 14px; }
-  .review-voice{
-    display:flex; align-items:center; gap:10px;
-    background: var(--surface-2); border:1px solid var(--line);
-    border-radius: 14px 14px 14px 4px;
-    padding: 10px 14px;
-  }
-  .review-voice audio{ width:100%; height:36px; }
-  .review-who{
-    display:flex; align-items:center; gap:12px; margin-top:auto;
-  }
-  .review-who .avatar{
-    width:42px; height:42px; border-radius:50%;
-    background: linear-gradient(135deg, var(--accent), var(--accent-2));
-    display:flex; align-items:center; justify-content:center;
-    font-family: var(--font-display); font-weight:900; font-size:17px; color:#05070a;
-    flex-shrink:0;
-  }
-  .review-who b{ font-family: var(--font-display); font-weight:700; font-size:14.5px; color:var(--text); display:block; }
-  .review-who span{ font-size:12px; color:var(--muted-2); }
-  .review-stars{ color:#fbbf24; font-size:13px; letter-spacing:2px; }
-
-  /* ===== LANGUAGES ===== */
-  .lang-row{ display:flex; gap:40px; flex-wrap:wrap; max-width:640px; margin:0 auto; }
-  .lang-item{ flex:1; min-width:220px; }
-  .lang-item .top{ display:flex; justify-content:space-between; margin-bottom:8px; font-size:14.5px; }
-  .lang-item .top b{ font-family: var(--font-display); font-weight:700; }
-  .lang-item .top span{ color:var(--muted); }
-
-  /* ===== CONTACT / FOOTER ===== */
-  .contact-cta{
-    background: linear-gradient(160deg, var(--surface-2), var(--panel));
-    border:1px solid var(--line); border-radius: 28px;
-    padding: 60px 6vw; text-align:center; max-width:1180px; margin:0 auto;
-  }
-  .contact-cta h2{ font-family: var(--font-display); font-weight:900; font-size: clamp(26px,4vw,34px); margin-bottom:14px; }
-  .contact-cta p{ color:var(--muted); max-width:520px; margin: 0 auto 30px; font-size:15px; }
-  .contact-cta .contact-row{ justify-content:center; margin-bottom:30px; }
-  footer{
-    text-align:center; padding: 40px 6vw; color:var(--muted-2); font-size:12.5px;
-  }
-  footer b{ color:var(--accent); }
+/* ---------- reveal ---------- */
+.js .reveal{opacity:0;transform:perspective(900px) rotateX(10deg) translateY(36px);transform-origin:50% 100%;transition:opacity .7s ease,transform .8s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0ms)}
+.js .reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){ *{animation:none!important;transition:none!important;scroll-behavior:auto!important} .js .reveal{opacity:1;transform:none} }
 </style>
 </head>
 <body>
 
-<header class="nav">
-  <div class="logo">رامي <span>محمود</span></div>
+<header class="nav"><div class="wrap">
+  <a class="brand" href="#top" aria-label="رامي محمود">
+    <svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#D4F23A"/><path d="M61 14 L79 20 L73 48 C69 69 54 81 29 83 L27 67 C45 65 53 58 56 45 Z" fill="#0B1424"/><circle cx="19" cy="50" r="9" fill="#0B1424"/></svg>
+    <span>رامي محمود</span></a>
   <ul class="links">
-    <li><a href="#about">نبذة</a></li>
-    <li><a href="#skills">المهارات</a></li>
+    <li><a href="#work">الأعمال</a></li>
+    <li><a href="#videos">الفيديو</a></li>
+    <li><a href="#services">الخدمات</a></li>
     <li><a href="#experience">الخبرات</a></li>
-    <li><a href="#projects">المشاريع</a></li>
-    <li><a href="#gallery">الأعمال المرئية</a></li>
     <li><a href="#reviews">التقييمات</a></li>
-    <li><a href="#contact">تواصل</a></li>
   </ul>
-  <a class="nav-cta" href="#contact">تواصل معي</a>
-</header>
+  <a class="cta" href="#contact">تواصل معي</a>
+</div></header>
 
+<main id="top">
 <!-- HERO -->
 <section class="hero">
-  <div class="hero-grid">
-    <div class="hero-text">
-      <h1>مرحباً، أنا <span class="accent">رامي</span><br>أهندس حلولاً تقنية ورقمية</h1>
-      <div class="roles">
-        <span class="dot">●</span><span>مهندس تكنولوجيا معلومات</span>
-        <span class="dot">●</span><span>مصمم وسائط متعددة</span>
-        <span class="dot">●</span><span>مستشار تقني</span>
-      </div>
-      <p class="lede">مهندس تقنية معلومات متخصص في الحلول التقنية والوسائط المتعددة، يجمع بين إدارة الأنظمة وتطوير واجهات المستخدم والإبداع في الهويات البصرية، مع توظيف متقدم لأدوات الذكاء الاصطناعي.</p>
-      <div class="btn-row">
-        <a class="btn primary" href="#contact">تواصل معي</a>
-        <a class="btn ghost" href="https://drive.google.com/drive/folders/1CNyCGz7XFZTdUWxY7MaPFcRG5MCZmxya?usp=drive_link" target="_blank" rel="noopener">معرض الأعمال ↗</a>
-      </div>
-      <div class="contact-row">
-        <div class="contact-pill"><b>📍</b>خميس مشيط، السعودية</div>
-        <div class="contact-pill"><b>📧</b><a href="mailto:rramixtech@gmail.com">rramixtech@gmail.com</a></div>
-        <div class="contact-pill"><b>📞</b><a href="https://wa.me/966562600418" target="_blank" rel="noopener">+966 56 260 0418</a></div>
-      </div>
-    </div>
-    <div class="hero-media">
-      <div class="photo-frame">
-        <div class="photo-inner">
-          <img src="assets/rami-photo.png" alt="رامي محمود عبدالعزيز">
+  <canvas id="scene" aria-hidden="true"></canvas>
+  <div class="floor" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="kicker">ملف الأعمال 2026</div>
+        <h1>رامي <em>محمود</em></h1>
+        <div class="roles"><span class="role">مصمم هويات بصرية</span><span class="role">إعلام رياضي</span><span class="role">مهندس تقنية معلومات</span></div>
+        <p class="lede">أبني الهوية من الشعار حتى تطبيقاتها، وأصنع المحتوى والحملات من الفكرة إلى النشر، مع توظيف متقدم لأدوات الذكاء الاصطناعي وخبرة في تشغيل الأكاديميات والحلول التقنية.</p>
+        <div class="btn-row">
+          <a class="btn primary" href="#work">شاهد الأعمال</a>
+          <a class="btn" href="assets/rami-portfolio.pdf" target="_blank" rel="noopener">ملف الأعمال PDF</a>
+          <a class="btn" href="assets/rami-cv.pdf" target="_blank" rel="noopener">السيرة الذاتية PDF</a>
+        </div>
+        <div class="pills">
+          <span class="pill">خميس مشيط، السعودية</span>
+          <span class="pill ltr"><a href="mailto:rramixtech@gmail.com">rramixtech@gmail.com</a></span>
+          <span class="pill ltr"><a href="https://wa.me/966562600418" target="_blank" rel="noopener">+966 56 260 0418</a></span>
         </div>
       </div>
-      <div class="float-badge"><div class="n">+3</div><div class="l">سنوات خبرة عملية</div></div>
-    </div>
-  </div>
-</section>
-
-<div class="stats">
-  <div class="stat-card"><div class="num">+30</div><div class="lbl">مشاريع رئيسية منجزة</div></div>
-  <div class="stat-card"><div class="num">+10</div><div class="lbl">جهات وشركات عمل</div></div>
-  <div class="stat-card"><div class="num">2</div><div class="lbl">العربية: ممتاز · الإنجليزية: جيد</div></div>
-  <div class="stat-card"><div class="num">6</div><div class="lbl">شهادات ودورات معتمدة</div></div>
-</div>
-
-<!-- ABOUT -->
-<section id="about">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">نبذة عني</div>
-      <h2>الهدف الوظيفي والملخص المهني</h2>
-    </div>
-    <div class="about-grid">
-      <div class="block">
-        <h3>الهدف الوظيفي</h3>
-        <p>توظيف الخبرة في تقنية المعلومات والإدارة التشغيلية والتحوّل الرقمي لدعم المؤسسات في تطوير أعمالها، عبر حلول تقنية وإدارية مبتكرة تجمع بين التفكير الاستراتيجي والإبداع الرقمي.</p>
-      </div>
-      <div class="block">
-        <h3>الملخص المهني</h3>
-        <p>مهندس تقنية معلومات متخصص في الحلول التقنية والوسائط المتعددة، يجمع بين إدارة الأنظمة وتطوير واجهات المستخدم والإبداع في الهويات البصرية، مع توظيف متقدم لأدوات الذكاء الاصطناعي.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills" style="background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">المهارات</div>
-      <h2>المهارات التقنية والمهنية</h2>
-    </div>
-    <div class="skills-wrap">
-      <div>
-        <div class="soft-title">مهارات تقنية</div>
-        <div class="skill-row"><div class="skill-top"><b>الدعم الفني وصيانة الأنظمة وإدارة الشبكات</b></div><div class="bar"><i style="width:92%"></i></div></div>
-        <div class="skill-row"><div class="skill-top"><b>تصميم وتحسين واجهات وتجربة المستخدم (UI/UX)</b></div><div class="bar"><i style="width:88%"></i></div></div>
-        <div class="skill-row"><div class="skill-top"><b>التصميم والمونتاج الرقمي الاحترافي</b></div><div class="bar"><i style="width:90%"></i></div></div>
-        <div class="skill-row"><div class="skill-top"><b>توظيف أدوات الذكاء الاصطناعي في إنتاج المحتوى</b></div><div class="bar"><i style="width:85%"></i></div></div>
-        <div class="skill-row"><div class="skill-top"><b>أنظمة الإدارة (ركاز، أونكس برو) و Office 365</b></div><div class="bar"><i style="width:87%"></i></div></div>
-      </div>
-      <div>
-        <div class="soft-title">مهارات إدارية وقيادية</div>
-        <div class="skill-row"><div class="skill-top"><b>إدارة المشاريع وتنظيم المهام والجداول الزمنية</b></div><div class="bar"><i style="width:90%"></i></div></div>
-        <div class="skill-row"><div class="skill-top"><b>التسويق الرقمي وإدارة حسابات التواصل الاجتماعي</b></div><div class="bar"><i style="width:88%"></i></div></div>
-        <div class="skill-row"><div class="skill-top"><b>القيادة والتحفيز وتوجيه الفرق نحو الأهداف المشتركة</b></div><div class="bar"><i style="width:85%"></i></div></div>
-        <div class="soft-title" style="margin-top:28px;">مهارات شخصية</div>
-        <div class="tags">
-          <span class="tag">القيادة وتحفيز الفرق</span>
-          <span class="tag">التواصل الفعّال</span>
-          <span class="tag">التفكير التحليلي</span>
-          <span class="tag">إدارة الوقت</span>
-          <span class="tag">الالتزام بالمواعيد</span>
-          <span class="tag">اتخاذ القرار</span>
-          <span class="tag">المرونة والتكيّف</span>
-          <span class="tag">التخطيط والتنظيم</span>
-          <span class="tag">الابتكار</span>
-          <span class="tag">التعلم المستمر</span>
+      <div class="photo-wrap tilt" data-tilt="14">
+        <div class="tilt-in">
+          <div class="photo">
+            <div class="img"><img src="assets/rami-photo.png" alt="رامي محمود عبدالعزيز" width="512" height="918"></div>
+            <div class="badge b1"><b>+3</b><span>سنوات خبرة عملية</span></div>
+            <div class="badge b2"><svg viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="24" fill="#D4F23A"/><path d="M61 14 L79 20 L73 48 C69 69 54 81 29 83 L27 67 C45 65 53 58 56 45 Z" fill="#0B1424"/><circle cx="19" cy="50" r="9" fill="#0B1424"/></svg>هويات · محتوى · تقنية</div>
+          </div>
         </div>
       </div>
     </div>
+    <div class="stats">
+      <div class="stat tilt" data-tilt="10"><div class="tilt-in"><b>+3</b><span>سنوات خبرة عملية</span></div></div>
+      <div class="stat tilt" data-tilt="10"><div class="tilt-in"><b>+10</b><span>جهات وشركات عملت معها</span></div></div>
+      <div class="stat tilt" data-tilt="10"><div class="tilt-in"><b>+24</b><span>شعاراً وهوية بصرية</span></div></div>
+      <div class="stat tilt" data-tilt="10"><div class="tilt-in"><b>+30</b><span>مشاريع رئيسية منجزة</span></div></div>
+    </div>
   </div>
 </section>
+
+<!-- 3D RING -->
+<section class="ring-sec" aria-label="أحدث بطاقات يوم المباراة">
+  <div class="wrap"><div class="head reveal" style="margin-bottom:6px"><div><div class="kicker">الأحدث</div><h2>يوم المباراة · سبارك 2026</h2></div><p>اسحب البطاقات لتدويرها، واضغط أي بطاقة لفتح المشروع.</p></div></div>
+  <div class="ring-stage" id="ringStage"><div class="ring" id="ring"></div></div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="band"><div class="wrap">
+  <div class="head reveal">
+    <div><div class="kicker">الأعمال</div><h2>مشاريع مختارة</h2></div>
+    <div class="filters" id="filters" role="group" aria-label="تصفية الأعمال حسب النوع"></div>
+  </div>
+  <div class="grid" id="grid"></div>
+</div></section>
+
+<!-- LIVE PROJECTS -->
+<section id="projects"><div class="wrap">
+  <div class="head reveal"><div><div class="kicker">على أرض الواقع</div><h2>مشاريع وإنجازات</h2></div><p>أعمال منشورة وروابطها الحيّة.</p></div>
+  <div class="cols3 live">
+    <div class="tilt reveal" data-tilt="8"><div class="tilt-in panel"><h3>الهوية البصرية — سبارك سبورت</h3><p>تطوير هوية بصرية كاملة شملت تصميم الشعار وكافة العناصر البصرية للعلامة التجارية.</p><a class="more" href="#work" data-open="spark-identity">شاهد الهوية ←</a><span class="glare"></span></div></div>
+    <div class="tilt reveal" data-tilt="8" style="--d:80ms"><div class="tilt-in panel"><h3>المتجر الإلكتروني — سبارك سبورت</h3><p>بناء وتطوير المتجر الإلكتروني الخاص بالشركة لدعم مبيعاتها الرقمية وتوسيع تواجدها الإلكتروني.</p><a class="more ltr" href="https://spark-fc.com/" target="_blank" rel="noopener">spark-fc.com ↗</a><span class="glare"></span></div></div>
+    <div class="tilt reveal" data-tilt="8" style="--d:160ms"><div class="tilt-in panel"><h3>المتجر الإلكتروني — جمعية حصين</h3><p>بناء وتطوير المتجر الإلكتروني للجمعية، ما وفّر منصة رقمية احترافية لدعم أنشطتها.</p><a class="more ltr" href="https://hasin.org.sa" target="_blank" rel="noopener">hasin.org.sa ↗</a><span class="glare"></span></div></div>
+    <div class="tilt reveal" data-tilt="8"><div class="tilt-in panel"><h3>خطط إعلامية متكاملة</h3><p>إعداد وتنفيذ خطط إعلامية شاملة لسبارك سبورت وجمعية حصين، شملت استراتيجيات المحتوى وإدارة الحسابات والحملات التسويقية.</p><span class="glare"></span></div></div>
+    <div class="tilt reveal" data-tilt="8" style="--d:80ms"><div class="tilt-in panel"><h3>مبادرة «أجاويد 3»</h3><p>ترشيح رسمي لتمثيل منطقة عسير في هذه المبادرة الإقليمية الكبرى.</p><span class="glare"></span></div></div>
+    <div class="tilt reveal" data-tilt="8" style="--d:160ms"><div class="tilt-in panel"><h3>بطولة مدارس المملكة — الجنوب</h3><p>تصميم وتنفيذ من أكبر بطولات المدارس في جنوب المملكة، بتوثيق وإشادة من جهات رسمية.</p><a class="more" href="https://x.com/ahadrafidah2030/status/1868726182470205755" target="_blank" rel="noopener">توثيق محافظة أحد رفيدة ↗</a> &nbsp; <a class="more" href="https://x.com/KnightForceFA/status/1898266464844493236" target="_blank" rel="noopener">فيديو الافتتاح ↗</a><span class="glare"></span></div></div>
+  </div>
+</div></section>
+
+<!-- VIDEOS -->
+<section id="videos" class="band"><div class="wrap">
+  <div class="head reveal"><div><div class="kicker">من معرض الأعمال</div><h2>الأعمال المرئية</h2></div><p>فيديوهات ومشاريع الوسائط المتعددة مصنّفة حسب أقسامها. المعرض الكامل على <a href="https://drive.google.com/drive/folders/1CNyCGz7XFZTdUWxY7MaPFcRG5MCZmxya?usp=drive_link" target="_blank" rel="noopener" style="color:var(--volt)">Drive ↗</a></p></div>
+  <div class="tabs" id="tabs">
+    <button class="chip" data-tab="ai" aria-pressed="true">إبداعات بالذكاء الاصطناعي</button>
+    <button class="chip" data-tab="open" aria-pressed="false">افتتاح البطولات</button>
+    <button class="chip" data-tab="challenge" aria-pressed="false">تحديات رياضية</button>
+    <button class="chip" data-tab="greet" aria-pressed="false">تهاني بالمناسبات</button>
+    <button class="chip" data-tab="predict" aria-pressed="false">توقعات المباريات</button>
+    <button class="chip" data-tab="social" aria-pressed="false">مقاطع اجتماعية</button>
+    <button class="chip" data-tab="summary" aria-pressed="false">ملخصات المباريات</button>
+    <button class="chip" data-tab="tips" aria-pressed="false">نصائح تدريبية</button>
+  </div>
+  <div class="pane active" data-pane="ai"><div class="vgrid">
+    <div class="video-card" data-id="1TQArzhpQDMRHaM1052089m4Zey7tgtBd" data-title="إعلان لأكاديمية 7"></div>
+    <div class="video-card" data-id="1_hqV9AfOBEGdLfEooAupDyMpCn21rPAG" data-title="إعلان لمنتج X1 بالذكاء الاصطناعي"></div>
+    <div class="video-card" data-id="1V7Zsaco_oxO5PgR5U46rK8MHFLQXg5U2" data-title="فديو يربط مفهوم الراحة بالنوم — إعلان"></div>
+    <div class="video-card" data-id="1Ud1W8Y6zLtoNgGmTfAnvWSzlaxYQaub0" data-title="فيديو إعلان الصيدلية"></div>
+    <div class="video-card" data-id="1AeCp76OI7jP7Iyw_-DFuB3LhwGMUKtg4" data-title="فيديو إعلان الأرق"></div>
+    <div class="video-card" data-id="1yAOkFSWz2tk3qcnl2T5kvhfsnbDEmuY0" data-title="أويا — تجربة النوم مع الغيوم"></div>
+    <div class="video-card" data-id="1q5kTodd69N2J2bFS8PVs2EOOR8HiyJa9" data-title="فيديو ذكاء اصطناعي لأكاديمية نادي ساس"></div>
+    <div class="video-card" data-id="1pmark6j4gu2sTZHZaLHgJCgAU-vBYxCH" data-title="شرح لتطوير واجهة موقع رتل"></div>
+    <div class="video-card" data-id="1HfQTDAqNBXdknBaiqUPfXxMTQQi9Ahr1" data-title="إعلان تمرين نجوم الاحتراف"></div>
+    <div class="video-card" data-id="1BcXKV4kcHbYLJwB39nVeTlR-UwsW1ZKw" data-title="فيديو تعليمي لقبلة جامع الخير — الجبزية"></div>
+  </div></div>
+  <div class="pane" data-pane="open"><div class="vgrid">
+    <div class="video-card" data-id="15w6mPnYSzLOAH8pI-DCYJ10y1sI8tyX-" data-title="دوري أبطال الفرسان 3"></div>
+    <div class="video-card" data-id="10YZ0Zost_RcvZ9zcbTfTt1AAJy9ae140" data-title="برومو الأكاديمية 2"></div>
+  </div></div>
+  <div class="pane" data-pane="challenge"><div class="vgrid">
+    <div class="video-card" data-id="1KJLI1AFLRT76Nx5USzSSxsGoSIZzU1hY" data-title="تحدي معرفة اللاعب"></div>
+    <div class="video-card" data-id="1RSECRJTzVbubMsDIad0Pk9eP-_TxRION" data-title="الفائز في المسابقة"></div>
+  </div></div>
+  <div class="pane" data-pane="greet"><div class="vgrid">
+    <div class="video-card" data-id="1pge6CyhFBFocWm-oSd_6z1dKS4uko7Ig" data-title="احتفال باليوم الوطني"></div>
+    <div class="video-card" data-id="1dwVOHmob2Xx8EChmzRYHS1Sm7_rXCZgF" data-title="تهنئة عيد"></div>
+    <div class="video-card" data-id="1YJsgjwUShj7TnxLH00daaW4rfPNPWcR_" data-title="عيد مبارك"></div>
+    <div class="video-card" data-id="15OUnJQIrX2TbjG4PbLeUWU3nw1wEAEe0" data-title="يوم التأسيس"></div>
+    <div class="video-card" data-id="1e-hVcY9_g7scNBZSX5_7PM0QI3NbWyi1" data-title="عام جديد وأهداف جديدة"></div>
+  </div></div>
+  <div class="pane" data-pane="predict"><div class="vgrid">
+    <div class="video-card" data-id="1175O0POtgyGPzUT0b9Qkc4AIOhXhkdH8" data-title="توقع مباريات (1)"></div>
+    <div class="video-card" data-id="16uOEsgluUoNfS-OB31LZIbBmtnoH_tSz" data-title="توقع مباريات (2)"></div>
+  </div></div>
+  <div class="pane" data-pane="social"><div class="vgrid">
+    <div class="video-card" data-id="1t72mIPhzoSymhC6_WHzwf-PS6go8CE6_" data-title="تجربة لطيفة"></div>
+    <div class="video-card" data-id="1byUV9tmYhUHCaJH6BWYLRlcMsxo1qASh" data-title="تحديات لطيفة"></div>
+    <div class="video-card" data-id="12s0nfTF4JBMhtgi6GR5biUnWxHrbgaIP" data-title="العودة للأكاديمية"></div>
+  </div></div>
+  <div class="pane" data-pane="summary"><div class="vgrid">
+    <div class="video-card" data-id="1k6PSs0nxkS2eBYc2qPHj7bp5mXn3fu6U" data-title="استضافة نادي أبها"></div>
+    <div class="video-card" data-id="1uIEPuxDdwh71jWY5gz9QQww_UVoqQegX" data-title="ملخص ضد أكاديمية الهدف"></div>
+    <div class="video-card" data-id="152ss7mZZsKG3dFjtIw3SxvGbZ5ojq-FP" data-title="ملخص U13 ضد أكاديمية ليبرو"></div>
+    <div class="video-card" data-id="1CaLWjPXFMGcdFuBGpTyRSh4YU92uSQ6k" data-title="ملخص ضد أكاديمية ليبرو U11"></div>
+    <div class="video-card" data-id="1T0RPRaaxZxmZGk_3x6Bw-ILskTap0Dtb" data-title="ملخص ضد أكاديمية ليبرو U17"></div>
+    <div class="video-card" data-id="164hdiJGcq1QKyUqoHbyIucVtxrsF0U2c" data-title="مباراة ضد أكاديمية جرش"></div>
+  </div></div>
+  <div class="pane" data-pane="tips"><div class="vgrid">
+    <div class="video-card" data-id="19U577LEar95t1HApF1CJ4unxFmxmmcm0" data-title="التمركز"></div>
+    <div class="video-card" data-id="1lc5H10j-Qmm_FjUC0JNLTfpv0njgOEMW" data-title="لماذا يقسو المدرب على اللاعب أحياناً"></div>
+    <div class="video-card" data-id="1R_I8X6WPoJLlFvrfZ89L0MdIQuaytj6p" data-title="تمرير الكرة"></div>
+    <div class="video-card" data-id="16oTKFFtD2AHE2DGJzKByUGzbGTz52oiF" data-title="تسديد الكرة"></div>
+  </div></div>
+</div></section>
+
+<!-- SERVICES -->
+<section id="services"><div class="wrap">
+  <div class="head reveal"><div><div class="kicker">الخدمات</div><h2>ماذا أقدّم</h2></div></div>
+  <div class="cols4 svc">
+    <div class="tilt reveal" data-tilt="10"><div class="tilt-in panel"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/><path d="M12 12l8-4.5M12 12v9M12 12L4 7.5"/></svg></div><h3>الهويات البصرية والتصميم</h3><ul><li>تصميم الشعارات وبناء الهوية</li><li>أدلة الاستخدام وتطبيقات الهوية</li><li>إعلانات وحملات السوشال ميديا</li><li>بروفايلات الشركات والمطبوعات</li></ul><span class="glare"></span></div></div>
+    <div class="tilt reveal" data-tilt="10" style="--d:80ms"><div class="tilt-in panel"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7l4 3-1.5 5h-5L8 10z"/></svg></div><h3>الإعلام وصناعة المحتوى الرياضي</h3><ul><li>بطاقات المباريات والنتائج</li><li>تغطية البطولات والفعاليات</li><li>المونتاج والموشن جرافيك</li><li>صور وفيديو بالذكاء الاصطناعي</li></ul><span class="glare"></span></div></div>
+    <div class="tilt reveal" data-tilt="10" style="--d:160ms"><div class="tilt-in panel"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 12h18M12 4v16"/><circle cx="12" cy="12" r="2.5"/></svg></div><h3>تشغيل الأكاديميات</h3><ul><li>تنظيم العمليات اليومية والجداول</li><li>التسجيل والاشتراكات</li><li>النماذج والمراسلات والتقارير</li><li>التسويق الرقمي وإدارة الحسابات</li></ul><span class="glare"></span></div></div>
+    <div class="tilt reveal" data-tilt="10" style="--d:240ms"><div class="tilt-in panel"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M9 9l-2 1.5L9 12M15 9l2 1.5L15 12"/></svg></div><h3>التقنية والتحول الرقمي</h3><ul><li>تصميم وإدارة المتاجر والمواقع</li><li>تحسين الواجهات وتجربة المستخدم</li><li>الدعم الفني وصيانة الأنظمة والشبكات</li><li>ركاز، أونكس برو، Office 365</li></ul><span class="glare"></span></div></div>
+  </div>
+  <div class="tags reveal" style="margin-top:26px">
+    <span class="tag">القيادة وتحفيز الفرق</span><span class="tag">التواصل الفعّال</span><span class="tag">التفكير التحليلي</span><span class="tag">إدارة الوقت</span><span class="tag">الالتزام بالمواعيد</span><span class="tag">اتخاذ القرار</span><span class="tag">المرونة والتكيّف</span><span class="tag">التخطيط والتنظيم</span><span class="tag">الابتكار</span><span class="tag">التعلم المستمر</span>
+  </div>
+</div></section>
 
 <!-- EXPERIENCE -->
-<section id="experience">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">المسيرة المهنية</div>
-      <h2>الخبرات المهنية</h2>
+<section id="experience" class="band"><div class="wrap">
+  <div class="head reveal"><div><div class="kicker">المسيرة المهنية</div><h2>الخبرات والمؤهلات</h2></div></div>
+  <div class="split">
+    <div class="tl">
+      <div class="job reveal"><h3>مستشار تقني ومطوّر واجهات</h3><div class="when">عمل حر / عن بُعد · 2023 — حتى الآن</div><ul>
+        <li>القطاع الرياضي: دعم تقني وإداري وإدارة عمليات عن بُعد لأكاديمية جو، أكاديمية الرواد، ونادي ساس الرياضي.</li>
+        <li>التجارة الإلكترونية: دعم فني شامل لاستقرار متاجر NOUVONA وغلا بوتيك وألماس للأزياء التراثية وخيالة.</li>
+        <li>تحسين واجهة وتجربة المستخدم (UI/UX) لمتجر جمعية رتل الخيرية لتسهيل رحلة التبرع والتصفح.</li></ul></div>
+      <div class="job reveal"><h3>إعلامي وداعم تقني</h3><div class="when">جمعية حصين الصحية · أبريل 2026</div><ul>
+        <li>دعم فني للأجهزة والأنظمة والشبكات لضمان استمرارية العمل.</li>
+        <li>بناء الحضور الرقمي للجمعية وإدارة المتجر الإلكتروني والخطط الإعلامية.</li></ul></div>
+      <div class="job reveal"><h3>مدير تشغيلي</h3><div class="when">شركة سبارك سبورت · يناير 2025 — فبراير 2026</div><ul>
+        <li>الإشراف الكامل على عمليات الدعم الفني للبنية التحتية التقنية.</li>
+        <li>قيادة التحوّل الاستراتيجي للعلامة التجارية وإدارة الهوية المؤسسية الجديدة.</li>
+        <li>إعداد المراسلات الرسمية والحملات التسويقية والتنظيمية.</li>
+        <li>تجهيز وتحديث الأنظمة والبرامج دورياً لضمان كفاءة العمليات.</li></ul></div>
+      <div class="job reveal"><h3>مسؤول دعم فني ومصمم وسائط متعددة</h3><div class="when">أكاديمية الفرسان · يناير 2024 — يناير 2025</div><ul>
+        <li>إدارة المشاريع الإعلامية من الفكرة إلى التسليم النهائي بالتعاون مع الإدارة.</li>
+        <li>تصميم وتحرير محتوى تعليمي وترويجي مدمج مع تقنيات الذكاء الاصطناعي.</li>
+        <li>دعم فني مباشر للأجهزة والشبكات وحل المشكلات لتقليل وقت التوقف.</li></ul></div>
     </div>
-    <div class="timeline">
-
-      <div class="tl-item">
-        <span class="tl-node"></span>
-        <div class="tl-head">
-          <div><span class="tl-role">مستشار تقني ومطوّر واجهات</span> — <span class="tl-org">عمل حر / عن بُعد</span></div>
-          <span class="tl-date">2023 — حتى الآن</span>
-        </div>
-        <ul class="tl-list">
-          <li>القطاع الرياضي: دعم تقني وإداري وإدارة عمليات عن بُعد لأكاديمية جو، أكاديمية الرواد، ونادي ساس الرياضي.</li>
-          <li>التجارة الإلكترونية: دعم فني شامل لاستقرار متاجر NOUVONA وغلا بوتيك وألماس للأزياء التراثية وخيالة.</li>
-          <li>تحسين واجهة وتجربة المستخدم (UI/UX) لمتجر جمعية رتل الخيرية لتسهيل رحلة التبرع والتصفح.</li>
-        </ul>
-      </div>
-
-      <div class="tl-item">
-        <span class="tl-node"></span>
-        <div class="tl-head">
-          <div><span class="tl-role">إعلامي وداعم تقني</span> — <span class="tl-org">جمعية حصين الصحية</span></div>
-          <span class="tl-date">أبريل 2026</span>
-        </div>
-        <ul class="tl-list">
-          <li>دعم فني للأجهزة والأنظمة والشبكات لضمان استمرارية العمل.</li>
-          <li>بناء الحضور الرقمي للجمعية وإدارة المتجر الإلكتروني والخطط الإعلامية.</li>
-        </ul>
-      </div>
-
-      <div class="tl-item">
-        <span class="tl-node"></span>
-        <div class="tl-head">
-          <div><span class="tl-role">مدير تشغيلي</span> — <span class="tl-org">شركة سبارك سبورت</span></div>
-          <span class="tl-date">يناير 2025 — فبراير 2026</span>
-        </div>
-        <ul class="tl-list">
-          <li>الإشراف الكامل على عمليات الدعم الفني للبنية التحتية التقنية.</li>
-          <li>قيادة التحوّل الاستراتيجي للعلامة التجارية وإدارة الهوية المؤسسية الجديدة.</li>
-          <li>إعداد المراسلات الرسمية والحملات التسويقية والتنظيمية.</li>
-          <li>تجهيز وتحديث الأنظمة والبرامج دورياً لضمان كفاءة العمليات.</li>
-        </ul>
-      </div>
-
-      <div class="tl-item">
-        <span class="tl-node"></span>
-        <div class="tl-head">
-          <div><span class="tl-role">مسؤول دعم فني ومصمم وسائط متعددة</span> — <span class="tl-org">أكاديمية الفرسان</span></div>
-          <span class="tl-date">يناير 2024 — يناير 2025</span>
-        </div>
-        <ul class="tl-list">
-          <li>إدارة المشاريع الإعلامية من الفكرة إلى التسليم النهائي بالتعاون مع الإدارة.</li>
-          <li>تصميم وتحرير محتوى تعليمي وترويجي مدمج مع تقنيات الذكاء الاصطناعي.</li>
-          <li>دعم فني مباشر للأجهزة والشبكات وحل المشكلات لتقليل وقت التوقف.</li>
-        </ul>
-      </div>
-
+    <div class="side">
+      <div class="panel reveal"><h3>التعليم</h3><p>بكالوريوس هندسة تكنولوجيا المعلومات<br>جامعة تعز، يونيو 2019 – يونيو 2024</p></div>
+      <div class="panel reveal"><h3>الشهادات والدورات</h3><ul>
+        <li>مقدّمة في التسويق عبر وسائل التواصل الاجتماعي، معتمدة من Meta، 2024</li>
+        <li>إتقان أنظمة الإدارة الشاملة: ركاز وأونكس برو</li>
+        <li>الرخصة الدولية لقيادة الحاسوب ICDL</li>
+        <li>شهادات تخصصية في المهارات الإدارية والأنظمة المحاسبية المتكاملة</li>
+        <li>شهادات شكر وتقدير من جهات رسمية، منها مبادرة أجاويد 3</li></ul></div>
+      <div class="panel reveal"><h3>اللغات</h3><p>العربية: ممتاز · الإنجليزية: جيد</p></div>
     </div>
   </div>
-</section>
+</div></section>
 
-<!-- EDUCATION -->
-<section style="background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">المؤهلات</div>
-      <h2>التعليم والشهادات</h2>
-    </div>
-    <div class="edu-grid">
-      <div class="edu-item"><span class="mark">◆</span><p>بكالوريوس هندسة تكنولوجيا المعلومات<span>جامعة تعز، يونيو 2019 – يونيو 2024</span></p></div>
-      <div class="edu-item"><span class="mark">◆</span><p>شهادة مقدّمة في التسويق عبر وسائل التواصل الاجتماعي<span>معتمدة من Meta، 2024</span></p></div>
-      <div class="edu-item"><span class="mark">◆</span><p>إتقان أنظمة الإدارة الشاملة<span>برنامج ركاز، وبرنامج أونكس برو</span></p></div>
-      <div class="edu-item"><span class="mark">◆</span><p>الرخصة الدولية لقيادة الحاسوب<span>ICDL</span></p></div>
-      <div class="edu-item"><span class="mark">◆</span><p>شهادات تخصصية في المهارات الإدارية والأنظمة المحاسبية المتكاملة</p></div>
-      <div class="edu-item"><span class="mark">◆</span><p>شهادات شكر وتقدير من جهات رسمية<span>منها شهادة من مبادرة أجاويد 3</span></p></div>
-    </div>
+<!-- REVIEWS -->
+<section id="reviews"><div class="wrap">
+  <div class="head reveal"><div><div class="kicker">آراء العملاء</div><h2>تقييمات العملاء</h2></div><p>ردود فعل حقيقية من عملاء استلموا أعمالهم، نصية وصوتية.</p></div>
+  <div class="cols4">
+    <div class="tilt reveal" data-tilt="8"><div class="tilt-in panel review">
+      <div class="quote">يا رهيب يا مجنون! 🔥</div><div class="quote">النتيجة النهائية خلاص خله — ممتاز</div>
+      <audio controls preload="none" src="assets/voices/review-2.ogg"></audio>
+      <div class="who"><div class="avatar">إ</div><div><b>إبراهيم البدراني</b><span>فيديوهات إعلانية بالذكاء الاصطناعي</span></div></div><div class="stars">★★★★★</div></div></div>
+    <div class="tilt reveal" data-tilt="8" style="--d:80ms"><div class="tilt-in panel review">
+      <div class="quote">النتيجة مرا ممتازة 👌</div><div class="quote">هذا زبط مرا.. ومن نفس الزاوية، واو!</div>
+      <div class="who"><div class="avatar">أ</div><div><b>أمل الثقفي</b><span>فيديو إعلاني — تصوير منتجات</span></div></div><div class="stars">★★★★★</div></div></div>
+    <div class="tilt reveal" data-tilt="8" style="--d:160ms"><div class="tilt-in panel review">
+      <div class="quote">ما شاء الله عليك.. كلها بطلة والله 👏</div><div class="quote">كل وحدة أفضل من الثانية 🤣</div>
+      <div class="who"><div class="avatar">ع</div><div><b>عميل — مكتب مذكرات نون</b><span>تصميم هوية إعلانية</span></div></div><div class="stars">★★★★★</div></div></div>
+    <div class="tilt reveal" data-tilt="8" style="--d:240ms"><div class="tilt-in panel review">
+      <audio controls preload="none" src="assets/voices/review-1.ogg"></audio>
+      <div class="who"><div class="avatar">س</div><div><b>أكاديمية نادي ساس الرياضي</b><span>دعم تقني وإداري عن بُعد</span></div></div><div class="stars">★★★★★</div></div></div>
   </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">أعمالي</div>
-      <h2>المشاريع والإنجازات</h2>
-    </div>
-    <div class="proj-grid">
-      <div class="proj-card">
-        <h3>الهوية البصرية — سبارك سبورت</h3>
-        <p>تطوير هوية بصرية كاملة ومبتكرة شملت تصميم الشعار وكافة العناصر البصرية للعلامة التجارية.</p>
-      </div>
-      <div class="proj-card">
-        <h3>المتجر الإلكتروني — سبارك سبورت</h3>
-        <p>بناء وتطوير المتجر الإلكتروني الخاص بالشركة، لدعم مبيعاتها الرقمية وتوسيع تواجدها الإلكتروني.</p>
-        <a href="https://spark-fc.com/" target="_blank" rel="noopener">spark-fc.com ↗</a>
-      </div>
-      <div class="proj-card">
-        <h3>المتجر الإلكتروني — جمعية حصين</h3>
-        <p>بناء وتطوير المتجر الإلكتروني للجمعية، ما وفّر منصة رقمية احترافية لدعم أنشطتها.</p>
-        <a href="https://hasin.org.sa" target="_blank" rel="noopener">hasin.org.sa ↗</a>
-      </div>
-      <div class="proj-card">
-        <h3>خطط إعلامية متكاملة</h3>
-        <p>إعداد وتنفيذ خطط إعلامية شاملة لسبارك سبورت وجمعية حصين، شملت استراتيجيات المحتوى وإدارة الحسابات والحملات التسويقية.</p>
-      </div>
-      <div class="proj-card">
-        <h3>مبادرة "أجاويد 3"</h3>
-        <p>ترشيح رسمي لتمثيل منطقة عسير في هذه المبادرة الإقليمية الكبرى.</p>
-      </div>
-      <div class="proj-card full">
-        <h3>بطولة مدارس المملكة — الجنوب</h3>
-        <p>تصميم وتنفيذ من أكبر بطولات المدارس في جنوب المملكة، بتوثيق وإشادة من جهات رسمية.</p>
-        <a href="https://x.com/ahadrafidah2030/status/1868726182470205755" target="_blank" rel="noopener">توثيق محافظة أحد رفيدة ↗</a>
-        &nbsp;·&nbsp;
-        <a href="https://x.com/KnightForceFA/status/1898266464844493236" target="_blank" rel="noopener">فيديو الافتتاح الرسمي ↗</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- MEDIA GALLERY -->
-<section id="gallery" style="background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">من معرض الأعمال</div>
-      <h2>الأعمال المرئية والتصاميم</h2>
-      <p>المجموعة الكاملة من فيديوهات ومشاريع الوسائط المتعددة، مصنّفة حسب أقسامها — ويمكن أيضاً تصفح المعرض الأصلي عبر <a href="https://drive.google.com/drive/folders/1CNyCGz7XFZTdUWxY7MaPFcRG5MCZmxya?usp=drive_link" target="_blank" rel="noopener" style="color:var(--accent);">رابط Drive</a>.</p>
-    </div>
-
-    <div class="gallery-tabs" id="galleryTabs">
-      <button class="gallery-tab active" data-tab="ai">إبداعات بالذكاء الاصطناعي</button>
-      <button class="gallery-tab" data-tab="open">افتتاح البطولات</button>
-      <button class="gallery-tab" data-tab="challenge">تحديات رياضية</button>
-      <button class="gallery-tab" data-tab="greet">تهاني بالمناسبات</button>
-      <button class="gallery-tab" data-tab="predict">توقعات المباريات</button>
-      <button class="gallery-tab" data-tab="social">مقاطع اجتماعية</button>
-      <button class="gallery-tab" data-tab="summary">ملخصات المباريات</button>
-      <button class="gallery-tab" data-tab="tips">نصائح تدريبية</button>
-    </div>
-
-    <div class="gallery-pane active" data-pane="ai">
-      <div class="gallery-grid">
-        <div class="video-card" data-id="1TQArzhpQDMRHaM1052089m4Zey7tgtBd" data-title="إعلان لأكاديمية 7"></div>
-        <div class="video-card" data-id="1_hqV9AfOBEGdLfEooAupDyMpCn21rPAG" data-title="إعلان لمنتج X1 بالذكاء الاصطناعي"></div>
-        <div class="video-card" data-id="1V7Zsaco_oxO5PgR5U46rK8MHFLQXg5U2" data-title="فديو يربط مفهوم الراحة بالنوم — إعلان"></div>
-        <div class="video-card" data-id="1Ud1W8Y6zLtoNgGmTfAnvWSzlaxYQaub0" data-title="فيديو إعلان الصيدلية"></div>
-        <div class="video-card" data-id="1AeCp76OI7jP7Iyw_-DFuB3LhwGMUKtg4" data-title="فيديو إعلان الأرق"></div>
-        <div class="video-card" data-id="1yAOkFSWz2tk3qcnl2T5kvhfsnbDEmuY0" data-title="أويا — تجربة النوم مع الغيوم"></div>
-        <div class="video-card" data-id="1q5kTodd69N2J2bFS8PVs2EOOR8HiyJa9" data-title="فيديو ذكاء اصطناعي لأكاديمية نادي ساس"></div>
-        <div class="video-card" data-id="1pmark6j4gu2sTZHZaLHgJCgAU-vBYxCH" data-title="شرح لتطوير واجهة موقع رتل"></div>
-        <div class="video-card" data-id="1HfQTDAqNBXdknBaiqUPfXxMTQQi9Ahr1" data-title="إعلان تمرين نجوم الاحتراف"></div>
-        <div class="video-card" data-id="1BcXKV4kcHbYLJwB39nVeTlR-UwsW1ZKw" data-title="فيديو تعليمي لقبلة جامع الخير — الجبزية"></div>
-      </div>
-    </div>
-
-    <div class="gallery-pane" data-pane="open">
-      <div class="gallery-grid">
-        <div class="video-card" data-id="15w6mPnYSzLOAH8pI-DCYJ10y1sI8tyX-" data-title="دوري أبطال الفرسان 3"></div>
-        <div class="video-card" data-id="10YZ0Zost_RcvZ9zcbTfTt1AAJy9ae140" data-title="برومو الأكاديمية 2"></div>
-      </div>
-    </div>
-
-    <div class="gallery-pane" data-pane="challenge">
-      <div class="gallery-grid">
-        <div class="video-card" data-id="1KJLI1AFLRT76Nx5USzSSxsGoSIZzU1hY" data-title="تحدي معرفة اللاعب"></div>
-        <div class="video-card" data-id="1RSECRJTzVbubMsDIad0Pk9eP-_TxRION" data-title="الفائز في المسابقة"></div>
-      </div>
-    </div>
-
-    <div class="gallery-pane" data-pane="greet">
-      <div class="gallery-grid">
-        <div class="video-card" data-id="1pge6CyhFBFocWm-oSd_6z1dKS4uko7Ig" data-title="احتفال باليوم الوطني"></div>
-        <div class="video-card" data-id="1dwVOHmob2Xx8EChmzRYHS1Sm7_rXCZgF" data-title="تهنئة عيد"></div>
-        <div class="video-card" data-id="1YJsgjwUShj7TnxLH00daaW4rfPNPWcR_" data-title="عيد مبارك"></div>
-        <div class="video-card" data-id="15OUnJQIrX2TbjG4PbLeUWU3nw1wEAEe0" data-title="يوم التأسيس"></div>
-        <div class="video-card" data-id="1e-hVcY9_g7scNBZSX5_7PM0QI3NbWyi1" data-title="عام جديد وأهداف جديدة"></div>
-      </div>
-    </div>
-
-    <div class="gallery-pane" data-pane="predict">
-      <div class="gallery-grid">
-        <div class="video-card" data-id="1175O0POtgyGPzUT0b9Qkc4AIOhXhkdH8" data-title="توقع مباريات (1)"></div>
-        <div class="video-card" data-id="16uOEsgluUoNfS-OB31LZIbBmtnoH_tSz" data-title="توقع مباريات (2)"></div>
-      </div>
-    </div>
-
-    <div class="gallery-pane" data-pane="social">
-      <div class="gallery-grid">
-        <div class="video-card" data-id="1t72mIPhzoSymhC6_WHzwf-PS6go8CE6_" data-title="تجربة لطيفة"></div>
-        <div class="video-card" data-id="1byUV9tmYhUHCaJH6BWYLRlcMsxo1qASh" data-title="تحديات لطيفة"></div>
-        <div class="video-card" data-id="12s0nfTF4JBMhtgi6GR5biUnWxHrbgaIP" data-title="العودة للأكاديمية"></div>
-      </div>
-    </div>
-
-    <div class="gallery-pane" data-pane="summary">
-      <div class="gallery-grid">
-        <div class="video-card" data-id="1k6PSs0nxkS2eBYc2qPHj7bp5mXn3fu6U" data-title="استضافة نادي أبها"></div>
-        <div class="video-card" data-id="1uIEPuxDdwh71jWY5gz9QQww_UVoqQegX" data-title="ملخص ضد أكاديمية الهدف"></div>
-        <div class="video-card" data-id="152ss7mZZsKG3dFjtIw3SxvGbZ5ojq-FP" data-title="ملخص U13 ضد أكاديمية ليبرو"></div>
-        <div class="video-card" data-id="1CaLWjPXFMGcdFuBGpTyRSh4YU92uSQ6k" data-title="ملخص ضد أكاديمية ليبرو U11"></div>
-        <div class="video-card" data-id="1T0RPRaaxZxmZGk_3x6Bw-ILskTap0Dtb" data-title="ملخص ضد أكاديمية ليبرو U17"></div>
-        <div class="video-card" data-id="164hdiJGcq1QKyUqoHbyIucVtxrsF0U2c" data-title="مباراة ضد أكاديمية جرش"></div>
-      </div>
-    </div>
-
-    <div class="gallery-pane" data-pane="tips">
-      <div class="gallery-grid">
-        <div class="video-card" data-id="19U577LEar95t1HApF1CJ4unxFmxmmcm0" data-title="التمركز"></div>
-        <div class="video-card" data-id="1lc5H10j-Qmm_FjUC0JNLTfpv0njgOEMW" data-title="لماذا يقسو المدرب على اللاعب أحياناً"></div>
-        <div class="video-card" data-id="1R_I8X6WPoJLlFvrfZ89L0MdIQuaytj6p" data-title="تمرير الكرة"></div>
-        <div class="video-card" data-id="16oTKFFtD2AHE2DGJzKByUGzbGTz52oiF" data-title="تسديد الكرة"></div>
-      </div>
-    </div>
-
-    <div class="design-block">
-      <h3>البورتفوليو الكامل للتصاميم</h3>
-      <p>ملف شامل لكل التصاميم التجارية والرياضية والهويات البصرية التي أنجزتها.</p>
-      <iframe class="pdf-frame" src="https://drive.google.com/file/d/1L6rMFN0CM6xnN5vRM2cd2liojFEmhjlx/preview" allow="autoplay" loading="lazy"></iframe>
-      <div style="margin-top:16px;">
-        <a class="btn ghost" href="https://drive.google.com/file/d/1L6rMFN0CM6xnN5vRM2cd2liojFEmhjlx/view" target="_blank" rel="noopener">فتح الملف في تبويب جديد ↗</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- TESTIMONIALS -->
-<section id="reviews">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">آراء العملاء</div>
-      <h2>تقييمات العملاء</h2>
-      <p>ردود فعل حقيقية من عملاء استلموا أعمالهم — نصية وصوتية.</p>
-    </div>
-    <div class="reviews-grid">
-
-      <div class="review-card">
-        <div class="quote">يا رهيب يا مجنون! 🔥</div>
-        <div class="quote">النتيجة النهائية خلاص خله — ممتاز</div>
-        <div class="review-voice"><audio controls preload="none" src="assets/voices/review-2.ogg"></audio></div>
-        <div class="review-who">
-          <div class="avatar">إ</div>
-          <div><b>إبراهيم البدراني</b><span>فيديوهات إعلانية بالذكاء الاصطناعي</span></div>
-        </div>
-        <div class="review-stars">★★★★★</div>
-      </div>
-
-      <div class="review-card">
-        <div class="quote">النتيجة مرا ممتازة 👌</div>
-        <div class="quote">هذا زبط مرا.. ومن نفس الزاوية، واو!</div>
-        <div class="review-who">
-          <div class="avatar">أ</div>
-          <div><b>أمل الثقفي</b><span>فيديو إعلاني — تصوير منتجات</span></div>
-        </div>
-        <div class="review-stars">★★★★★</div>
-      </div>
-
-      <div class="review-card">
-        <div class="quote">ما شاء الله عليك.. كلها بطلة والله 👏</div>
-        <div class="quote">كل وحدة أفضل من الثانية 🤣</div>
-        <div class="review-who">
-          <div class="avatar">ع</div>
-          <div><b>عميل — مكتب مذكرات نون</b><span>تصميم هوية إعلانية</span></div>
-        </div>
-        <div class="review-stars">★★★★★</div>
-      </div>
-
-      <div class="review-card">
-        <div class="review-voice"><audio controls preload="none" src="assets/voices/review-1.ogg"></audio></div>
-        <div class="review-who">
-          <div class="avatar">س</div>
-          <div><b>أكاديمية نادي ساس الرياضي</b><span>دعم تقني وإداري عن بُعد</span></div>
-        </div>
-        <div class="review-stars">★★★★★</div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- LANGUAGES -->
-<section style="background:var(--panel); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
-  <div class="container">
-    <div class="section-head">
-      <div class="kicker">اللغات</div>
-      <h2>لغات التواصل</h2>
-    </div>
-    <div class="lang-row">
-      <div class="lang-item">
-        <div class="top"><b>العربية</b><span>ممتاز</span></div>
-        <div class="bar"><i style="width:96%"></i></div>
-      </div>
-      <div class="lang-item">
-        <div class="top"><b>الإنجليزية</b><span>جيد</span></div>
-        <div class="bar"><i style="width:65%"></i></div>
-      </div>
-    </div>
-  </div>
-</section>
+</div></section>
 
 <!-- CONTACT -->
-<section id="contact">
-  <div class="contact-cta">
+<section id="contact" style="padding-top:0"><div class="wrap">
+  <div class="contact-box reveal">
+    <svg class="mark" viewBox="6 9 78 78" aria-hidden="true"><path d="M61 14 L79 20 L73 48 C69 69 54 81 29 83 L27 67 C45 65 53 58 56 45 Z" fill="#0B1424"/><circle cx="19" cy="50" r="9" fill="#0B1424"/></svg>
+    <div class="kicker">للتواصل</div>
     <h2>لنعمل معاً على مشروعك القادم</h2>
-    <p>متاح للعمل عن بُعد والمشاريع الحرة في الدعم التقني، تطوير الواجهات، والهوية البصرية.</p>
-    <div class="contact-row">
-      <div class="contact-pill"><b>📍</b>خميس مشيط، السعودية</div>
-      <div class="contact-pill"><b>📧</b><a href="mailto:rramixtech@gmail.com">rramixtech@gmail.com</a></div>
-      <div class="contact-pill"><b>📞</b><a href="https://wa.me/966562600418" target="_blank" rel="noopener">+966 56 260 0418</a></div>
-      <div class="contact-pill link">🎞️ <a href="https://drive.google.com/drive/folders/1CNyCGz7XFZTdUWxY7MaPFcRG5MCZmxya?usp=drive_link" target="_blank" rel="noopener">معرض الأعمال</a></div>
+    <p>متاح للعمل عن بُعد والمشاريع الحرة في الهوية البصرية، المحتوى الرياضي، الدعم التقني وتطوير الواجهات.</p>
+    <div class="rows">
+      <a class="row" href="https://wa.me/966562600418" target="_blank" rel="noopener"><b>واتساب</b><span class="ltr">+966 56 260 0418</span><i>↗</i></a>
+      <a class="row" href="mailto:rramixtech@gmail.com"><b>البريد</b><span class="ltr">rramixtech@gmail.com</span><i>↗</i></a>
+      <a class="row" href="https://drive.google.com/drive/folders/1CNyCGz7XFZTdUWxY7MaPFcRG5MCZmxya?usp=drive_link" target="_blank" rel="noopener"><b>معرض الأعمال</b><span>مجلد Drive الكامل</span><i>↗</i></a>
+      <div class="row"><b>الموقع</b><span>خميس مشيط، المملكة العربية السعودية</span></div>
     </div>
-    <a class="btn primary" href="mailto:rramixtech@gmail.com">راسلني عبر البريد الإلكتروني</a>
   </div>
-</section>
+</div></section>
+</main>
+<div class="wrap"><footer><span>الموقع الشخصي لـ رامي محمود عبدالعزيز — © 2026</span><span>هويات بصرية · إعلام رياضي · تقنية</span></footer></div>
 
-<footer>الموقع الشخصي لـ <b>رامي محمود عبدالعزيز</b> — © 2026</footer>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-title" hidden>
+  <div class="wrap"><div class="m-top"><div><h3 id="m-title"></h3><div class="cnt" id="m-count"></div></div><button class="icon" id="m-close" type="button" aria-label="إغلاق">✕</button></div></div>
+  <div class="stage" id="stage"><div class="frame"><img id="m-img" alt=""></div>
+    <button class="icon prev" id="m-prev" type="button" aria-label="الصورة السابقة">→</button>
+    <button class="icon next" id="m-next" type="button" aria-label="الصورة التالية">←</button></div>
+  <div class="wrap"><div class="m-bot"><div class="thumbs" id="m-thumbs"></div><p id="m-desc"></p><div class="tags" id="m-tags"></div></div></div>
+</div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
 <script>
-  document.querySelectorAll('.video-card').forEach(function(card){
-    var id = card.getAttribute('data-id');
-    var title = card.getAttribute('data-title');
-    var frame = document.createElement('div');
-    frame.className = 'frame';
-    frame.innerHTML = '<div class="play-btn"></div>';
-    var cap = document.createElement('div');
-    cap.className = 'cap';
-    cap.innerHTML = '<h4>' + title + '</h4><span>انقر للتشغيل</span>';
-    card.appendChild(frame);
-    card.appendChild(cap);
-    frame.addEventListener('click', function(){
-      if (frame.querySelector('iframe')) return;
-      var iframe = document.createElement('iframe');
-      iframe.src = 'https://drive.google.com/file/d/' + id + '/preview';
-      iframe.allow = 'autoplay';
-      iframe.loading = 'lazy';
-      frame.innerHTML = '';
-      frame.appendChild(iframe);
-      cap.querySelector('span').textContent = 'قيد التشغيل';
-    });
-  });
+document.documentElement.classList.add('js');
+const DATA = [{"id": "spark-identity", "cat": "identity", "title": "هوية شركة سبارك سبورت", "year": "2025", "desc": "هوية بصرية كاملة لشركة رياضية: شعار يجمع الدرع والكرة والصاعقة، مع الألوان والخط والنقشة، وتطبيقاتها على الأطقم الرسمية والقرطاسية ولوحات المباني ومحطات الانتظار.", "tags": ["شعار", "دليل هوية", "أطقم رسمية", "تطبيقات"], "imgs": [{"s": "assets/work/pf14.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf8.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf9.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf11.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf13.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf10.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf12.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf16.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf22.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf17.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf18.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf19.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf24.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf25.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf21.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf23.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf15.jpg", "w": 1300, "h": 920}]}, {"id": "spark-2026", "cat": "sports", "title": "محتوى سبارك سبورت 2026", "year": "2026", "desc": "أحدث أعمالي: منظومة بطاقات يوم المباراة والنتائج بقالب موحّد لكل الفئات السنية، مع إعلانات البطولة الداخلية وعروض الاشتراك وتخفيضات الحجوزات ومواعيد التمرين.", "tags": ["يوم المباراة", "النتائج", "عروض وتسجيل", "بطولات"], "imgs": [{"s": "assets/work/fl_phone.jpg", "w": 1200, "h": 896}, {"s": "assets/work/cv9.jpg", "w": 731, "h": 1300}, {"s": "assets/work/cv10.jpg", "w": 731, "h": 1300}, {"s": "assets/work/cv19.jpg", "w": 732, "h": 1300}, {"s": "assets/work/cv18.jpg", "w": 732, "h": 1300}, {"s": "assets/work/cv11.jpg", "w": 731, "h": 1300}, {"s": "assets/work/cv14.jpg", "w": 732, "h": 1300}, {"s": "assets/work/cv15.jpg", "w": 732, "h": 1300}, {"s": "assets/work/cv2.jpg", "w": 731, "h": 1300}, {"s": "assets/work/cv6.jpg", "w": 1041, "h": 1300}, {"s": "assets/work/cv4.jpg", "w": 1229, "h": 1300}, {"s": "assets/work/cv3.jpg", "w": 1041, "h": 1300}, {"s": "assets/work/cv1.jpg", "w": 975, "h": 1300}, {"s": "assets/work/cv7.jpg", "w": 868, "h": 1300}]}, {"id": "bazz", "cat": "identity", "title": "هوية متجر باز للأزياء", "year": "2026", "desc": "هوية متجر أزياء من الصفر: شعار الياقة، ألوان العقيق والذهب، ودليل استخدام من 21 صفحة، مع تطبيقات الهوية على التغليف والملابس والواجهة واللوحات الإعلانية.", "tags": ["شعار", "دليل هوية", "تغليف", "لوحات إعلانية"], "imgs": [{"s": "assets/work/mk_store.jpg", "w": 1300, "h": 726}, {"s": "assets/work/bz1.jpg", "w": 1300, "h": 804}, {"s": "assets/work/bz3.jpg", "w": 1300, "h": 804}, {"s": "assets/work/bz5.jpg", "w": 1300, "h": 804}, {"s": "assets/work/bz2.jpg", "w": 1300, "h": 804}, {"s": "assets/work/mk_bag.jpg", "w": 896, "h": 1200}, {"s": "assets/work/mk_jacket.jpg", "w": 896, "h": 1200}, {"s": "assets/work/mk_tag.jpg", "w": 896, "h": 1200}, {"s": "assets/work/mk_lightbox.jpg", "w": 1200, "h": 896}, {"s": "assets/work/mk_cap.jpg", "w": 1200, "h": 896}, {"s": "assets/work/mk_tee.jpg", "w": 1200, "h": 896}, {"s": "assets/work/mk_billboard.jpg", "w": 1300, "h": 726}, {"s": "assets/work/mk_phone.jpg", "w": 896, "h": 1200}, {"s": "assets/work/mk_cards.jpg", "w": 1200, "h": 896}, {"s": "assets/work/mk_bus.jpg", "w": 1200, "h": 896}]}, {"id": "bon", "cat": "identity", "title": "هوية بن اليمن", "year": "", "desc": "هوية متجر قهوة: شعار يجمع كلمة «بُن» مع حبة البن وورقتها، مبنيّ على النسبة الذهبية، مع تطبيقاته على واجهة المحل والتغليف والمركبات.", "tags": ["شعار", "تغليف", "واجهة محل"], "imgs": [{"s": "assets/work/fl_bonstore.jpg", "w": 1200, "h": 896}, {"s": "assets/work/fl_bonpack.jpg", "w": 1200, "h": 896}, {"s": "assets/work/pf26.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf27.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf28.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf30.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf32.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf31.jpg", "w": 1300, "h": 920}]}, {"id": "madain", "cat": "identity", "title": "هوية مدائن التوسعة للمقاولات", "year": "", "desc": "شعار بالخط الكوفي المربّع يرسم أفق مدينة من اسم الشركة، مع نظام ألوان وتطبيقات على لوحات المواقع ومعدات السلامة.", "tags": ["شعار كوفي", "ألوان", "تطبيقات ميدانية"], "imgs": [{"s": "assets/work/fl_site.jpg", "w": 1200, "h": 896}, {"s": "assets/work/fl_helmet.jpg", "w": 1200, "h": 896}, {"s": "assets/work/pf3.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf4.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf5.jpg", "w": 1300, "h": 920}]}, {"id": "logos", "cat": "identity", "title": "مجموعة الشعارات", "year": "", "desc": "شعارات صمّمتها لشركات ومؤسسات وأفراد في مجالات المقاولات والسفر والصحة والرياضة والتقنية.", "tags": ["24 شعاراً", "عربي ولاتيني"], "imgs": [{"s": "assets/work/pf43.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf44.jpg", "w": 1300, "h": 920}]}, {"id": "web", "cat": "web", "title": "المتاجر والمواقع", "year": "", "desc": "تصميم واجهات متاجر إلكترونية وموقع إخباري متجاوبة مع الجوال والحاسوب، من الصفحة الرئيسية حتى صفحة المنتج.", "tags": ["متاجر إلكترونية", "موقع إخباري", "UI/UX"], "imgs": [{"s": "assets/work/pf39.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf40.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf41.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf35.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf34.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf36.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf37.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf50.jpg", "w": 1300, "h": 920}]}, {"id": "campaigns", "cat": "commercial", "title": "الحملات التجارية", "year": "", "desc": "إعلانات سوشال ميديا لمنتجات وخدمات: أغذية، تأجير سيارات، سفر وسياحة، عطور وعناية، ومحتوى خيري وتقني.", "tags": ["إعلانات منتجات", "سفر وسياحة", "عطور", "شبكات منشورات"], "imgs": [{"s": "assets/work/pf59.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf58.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf53.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf65.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf69.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf63.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf61.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf54.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf70.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf72.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf62.jpg", "w": 1300, "h": 920}]}, {"id": "academies", "cat": "sports", "title": "محتوى الأكاديميات", "year": "2024", "desc": "أعمال لأكاديميات الفرسان والرواد وساس وطارق: بطاقات النهائيات، جداول البطولات، الأطقم، العروض وإعلانات التسجيل.", "tags": ["بطاقات مباريات", "بطولات", "أطقم", "عروض"], "imgs": [{"s": "assets/work/pf80.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf75.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf74.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf78.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf79.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf83.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf84.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf85.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf86.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf89.jpg", "w": 1300, "h": 920}]}, {"id": "print", "cat": "print", "title": "البروفايلات والمطبوعات", "year": "", "desc": "تصميم ملفات تعريفية للشركات، ولوحات إعلانية، وبطاقات عمل.", "tags": ["بروفايلات شركات", "لوحات", "بطاقات عمل"], "imgs": [{"s": "assets/work/pf46.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf47.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf48.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf91.jpg", "w": 1300, "h": 920}, {"s": "assets/work/pf92.jpg", "w": 1300, "h": 920}]}];
+const CATS = [["all","الكل"],["identity","هويات بصرية"],["sports","إعلام رياضي"],["commercial","حملات تجارية"],["web","مواقع ومتاجر"],["print","مطبوعات"]];
+const catName = Object.fromEntries(CATS);
+const $ = id => document.getElementById(id);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+let filter = "all", cur = null, idx = 0, lastFocus = null;
 
-  var tabs = document.querySelectorAll('.gallery-tab');
-  var panes = document.querySelectorAll('.gallery-pane');
-  tabs.forEach(function(tab){
-    tab.addEventListener('click', function(){
-      var target = tab.getAttribute('data-tab');
-      tabs.forEach(function(t){ t.classList.remove('active'); });
-      panes.forEach(function(p){ p.classList.remove('active'); });
-      tab.classList.add('active');
-      document.querySelector('.gallery-pane[data-pane="' + target + '"]').classList.add('active');
-    });
-  });
+/* ---- work grid + modal ---- */
+function renderFilters(){
+  $("filters").innerHTML = CATS.map(([k,n]) => { const c = k==="all" ? DATA.length : DATA.filter(p => p.cat===k).length;
+    return `<button type="button" class="chip" data-cat="${k}" aria-pressed="${k===filter}">${n}<small>${c}</small></button>`; }).join("");
+}
+function renderGrid(){
+  const list = DATA.filter(p => filter==="all" || p.cat===filter);
+  $("grid").innerHTML = list.map((p,i) => { const c = p.imgs[0];
+    return `<button type="button" class="card tilt${filter==="all" && i<2 ? " feature":""}" data-tilt="7" data-id="${p.id}"><span class="tilt-in">
+      <span class="cover"><img src="${c.s}" alt="" loading="lazy" width="${c.w}" height="${c.h}"><span class="count">${p.imgs.length} صورة</span></span>
+      <span class="meta"><span class="cat">${catName[p.cat]}${p.year ? " · "+p.year : ""}</span><h3>${p.title}</h3><span class="open">افتح المشروع ←</span></span><span class="glare"></span></span></button>`; }).join("");
+}
+function show(i){ idx = (i + cur.imgs.length) % cur.imgs.length; const im = cur.imgs[idx];
+  $("m-img").src = im.s; $("m-img").alt = cur.title + "، صورة " + (idx+1);
+  $("m-count").textContent = (idx+1) + " / " + cur.imgs.length;
+  [...$("m-thumbs").children].forEach((b,k) => { b.setAttribute("aria-current", k===idx); if(k===idx) b.scrollIntoView({block:"nearest",inline:"center"}); }); }
+function openProject(id, start){ cur = DATA.find(p => p.id===id); if(!cur) return; lastFocus = document.activeElement;
+  $("m-title").textContent = cur.title; $("m-desc").textContent = cur.desc;
+  $("m-tags").innerHTML = cur.tags.map(t => `<span class="tag">${t}</span>`).join("");
+  $("m-thumbs").innerHTML = cur.imgs.map((im,k) => `<button type="button" data-k="${k}" aria-label="صورة ${k+1}"><img src="${im.s}" alt="" loading="lazy"></button>`).join("");
+  $("modal").hidden = false; document.documentElement.style.overflow = "hidden"; show(start||0); $("m-close").focus(); }
+function closeProject(){ $("modal").hidden = true; document.documentElement.style.overflow = ""; if(lastFocus) lastFocus.focus(); cur = null; }
+$("filters").addEventListener("click", e => { const b = e.target.closest("[data-cat]"); if(!b) return; filter = b.dataset.cat; renderFilters(); renderGrid(); });
+$("grid").addEventListener("click", e => { const c = e.target.closest("[data-id]"); if(c) openProject(c.dataset.id); });
+document.addEventListener("click", e => { const a = e.target.closest("[data-open]"); if(a){ e.preventDefault(); openProject(a.dataset.open); } });
+$("m-close").addEventListener("click", closeProject);
+$("m-prev").addEventListener("click", () => show(idx-1));
+$("m-next").addEventListener("click", () => show(idx+1));
+$("m-thumbs").addEventListener("click", e => { const b = e.target.closest("[data-k]"); if(b) show(+b.dataset.k); });
+$("stage").addEventListener("click", e => { if(e.target===$("stage") || e.target.classList.contains("frame")) closeProject(); });
+document.addEventListener("keydown", e => { if(!cur) return; if(e.key==="Escape") closeProject(); else if(e.key==="ArrowLeft") show(idx+1); else if(e.key==="ArrowRight") show(idx-1); });
+let tx = null;
+$("stage").addEventListener("touchstart", e => { tx = e.touches[0].clientX; }, {passive:true});
+$("stage").addEventListener("touchend", e => { if(tx===null) return; const dx = e.changedTouches[0].clientX - tx; if(Math.abs(dx)>50) show(idx + (dx>0 ? 1 : -1)); tx = null; });
+renderFilters(); renderGrid();
+
+/* ---- 3D tilt ---- */
+if(fine && !reduce){
+  document.addEventListener("pointermove", e => { const t = e.target.closest && e.target.closest(".tilt"); if(!t) return;
+    const r = t.getBoundingClientRect(), max = +(t.dataset.tilt||8), px = (e.clientX-r.left)/r.width, py = (e.clientY-r.top)/r.height, el = t.querySelector(".tilt-in");
+    el.style.setProperty("--ry", ((px-.5)*2*max).toFixed(2)+"deg"); el.style.setProperty("--rx", ((.5-py)*2*max).toFixed(2)+"deg");
+    el.style.setProperty("--gx", (px*100).toFixed(1)+"%"); el.style.setProperty("--gy", (py*100).toFixed(1)+"%"); });
+  document.addEventListener("pointerout", e => { const t = e.target.closest && e.target.closest(".tilt"); if(!t || t.contains(e.relatedTarget)) return;
+    const el = t.querySelector(".tilt-in"); el.style.setProperty("--rx","0deg"); el.style.setProperty("--ry","0deg"); });
+}
+
+/* ---- reveal ---- */
+const io = new IntersectionObserver(es => es.forEach(en => { if(en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); } }), {rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+
+/* ---- 3D ring ---- */
+(function(){
+  const proj = DATA.find(p => p.id==="spark-2026"); if(!proj) return;
+  const items = proj.imgs.map((im,k) => ({im,k})).filter(o => o.im.h > o.im.w*1.5).slice(0,8);
+  const ring = $("ring"), stage = $("ringStage"), n = items.length; if(n < 5){ stage.parentElement.hidden = true; return; }
+  ring.innerHTML = items.map((o,i) => `<button type="button" style="--i:${i}" data-k="${o.k}" aria-label="بطاقة ${i+1}"><img src="${o.im.s}" alt="" loading="lazy" draggable="false"></button>`).join("");
+  let angle = 0, vel = reduce ? 0 : -.12, drag = false, lastX = 0, moved = 0, hover = false, visible = false;
+  function size(){ const w = Math.max(132, Math.min(210, innerWidth*.2)); const r = Math.round((w/2)/Math.tan(Math.PI/n)) + 26;
+    ring.style.setProperty("--w", w+"px"); ring.style.setProperty("--r", r+"px"); ring.style.setProperty("--step", (360/n)+"deg"); }
+  size(); addEventListener("resize", size);
+  stage.addEventListener("pointerdown", e => { drag = true; moved = 0; lastX = e.clientX; });
+  addEventListener("pointermove", e => { if(!drag) return; const dx = e.clientX-lastX; lastX = e.clientX; moved += Math.abs(dx); angle += dx*.35; vel = dx*.05; });
+  addEventListener("pointerup", () => { drag = false; });
+  stage.addEventListener("pointerenter", () => hover = true); stage.addEventListener("pointerleave", () => hover = false);
+  ring.addEventListener("click", e => { const b = e.target.closest("[data-k]"); if(b && moved < 8) openProject("spark-2026", +b.dataset.k); });
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(stage);
+  (function loop(){ if(visible && !drag){ if(!reduce){ const target = hover ? 0 : -.12; vel += (target-vel)*.03; } else vel *= .9; angle += vel; }
+    ring.style.setProperty("--a", angle.toFixed(2)+"deg"); requestAnimationFrame(loop); })();
+})();
+
+/* ---- videos ---- */
+document.querySelectorAll(".video-card").forEach(card => { const id = card.dataset.id, title = card.dataset.title;
+  const frame = document.createElement("div"); frame.className = "frame";
+  frame.innerHTML = `<img src="https://drive.google.com/thumbnail?id=${id}&sz=w640" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()"><div class="play"></div>`;
+  const cap = document.createElement("div"); cap.className = "cap"; cap.innerHTML = `<h4>${title}</h4><span>انقر للتشغيل</span>`;
+  card.append(frame, cap);
+  frame.addEventListener("click", () => { if(frame.querySelector("iframe")) return; const f = document.createElement("iframe");
+    f.src = "https://drive.google.com/file/d/"+id+"/preview"; f.allow = "autoplay"; f.title = title; frame.innerHTML = ""; frame.appendChild(f); cap.querySelector("span").textContent = "قيد التشغيل"; }); });
+$("tabs").addEventListener("click", e => { const t = e.target.closest("[data-tab]"); if(!t) return;
+  document.querySelectorAll("#tabs .chip").forEach(c => c.setAttribute("aria-pressed", c===t));
+  document.querySelectorAll(".pane").forEach(p => p.classList.toggle("active", p.dataset.pane===t.dataset.tab)); });
+
+/* ---- 3D scene (three.js) ---- */
+addEventListener("load", () => {
+  if(!window.THREE) return; const cv = $("scene"), hero = cv.parentElement; let renderer;
+  try { renderer = new THREE.WebGLRenderer({canvas:cv, alpha:true, antialias:true}); } catch(_) { return; }
+  renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(38, 1, .1, 100); cam.position.set(0, 0, 10);
+  const g = new THREE.Group(); scene.add(g);
+  const geo = new THREE.IcosahedronGeometry(2.2, 1);
+  const ball = new THREE.Mesh(geo, new THREE.MeshStandardMaterial({color:0x14285c, flatShading:true, metalness:.4, roughness:.42, transparent:true, opacity:.9}));
+  ball.add(new THREE.LineSegments(new THREE.EdgesGeometry(geo), new THREE.LineBasicMaterial({color:0xD4F23A, transparent:true, opacity:.42})));
+  g.add(ball);
+  const r1 = new THREE.Mesh(new THREE.TorusGeometry(3.25, .014, 8, 140), new THREE.MeshBasicMaterial({color:0x2B50FF})); r1.rotation.x = 1.25; g.add(r1);
+  const r2 = new THREE.Mesh(new THREE.TorusGeometry(3.6, .01, 8, 140), new THREE.MeshBasicMaterial({color:0xD4F23A, transparent:true, opacity:.32})); r2.rotation.set(1.05, .5, 0); g.add(r2);
+  const N = 320, pos = new Float32Array(N*3); for(let i=0;i<N;i++){ pos[i*3] = (Math.random()-.5)*26; pos[i*3+1] = (Math.random()-.5)*14; pos[i*3+2] = (Math.random()-.5)*10 - 2; }
+  const pg = new THREE.BufferGeometry(); pg.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+  const pts = new THREE.Points(pg, new THREE.PointsMaterial({color:0xF5F3EC, size:.045, transparent:true, opacity:.55})); scene.add(pts);
+  scene.add(new THREE.AmbientLight(0x8899ff, .7));
+  const d = new THREE.DirectionalLight(0xffffff, 1.15); d.position.set(3, 4, 6); scene.add(d);
+  const p = new THREE.PointLight(0xD4F23A, 1.4, 22); p.position.set(-5, -2, 4); scene.add(p);
+  let mx = 0, my = 0, visible = true, t = 0;
+  function size(){ const w = hero.clientWidth, h = hero.clientHeight; renderer.setSize(w, h, false); cam.aspect = w/h; cam.updateProjectionMatrix();
+    const wide = w > 860; g.position.set(wide ? -4.6*Math.min(1.15, cam.aspect/1.7) : 0, wide ? .4 : 2.9, 0); g.scale.setScalar(wide ? .95 : .6); }
+  size(); addEventListener("resize", size);
+  addEventListener("pointermove", e => { mx = e.clientX/innerWidth - .5; my = e.clientY/innerHeight - .5; });
+  new IntersectionObserver(es => { visible = es[0].isIntersecting; }).observe(hero);
+  (function loop(){ requestAnimationFrame(loop); if(!visible) return; t += .01;
+    if(!reduce){ ball.rotation.y += .004; ball.rotation.x += .0015; r1.rotation.z += .003; r2.rotation.z -= .002; pts.rotation.y += .0004; g.position.y += Math.sin(t)*.0018; }
+    g.rotation.y += (mx*.6 - g.rotation.y)*.05; g.rotation.x += (my*.4 - g.rotation.x)*.05; renderer.render(scene, cam); })();
+});
 </script>
-
 </body>
 </html>
